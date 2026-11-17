@@ -1,0 +1,36 @@
+covariate,level,n,pct
+birth_category,preterm AGA,288,7.6
+birth_category,preterm SGA,91,2.4
+birth_category,term AGA,2283,60.5
+birth_category,term SGA,843,22.3
+birth_category,missing,267,7.1
+site,Bangladesh,938,24.9
+site,Pakistan,1116,29.6
+site,Tanzania,1718,45.5
+Wealth_index,Middle,1376,36.5
+Wealth_index,Poor,1125,29.8
+Wealth_index,Rich,1269,33.6
+Wealth_index,missing,2,0.1
+sex,male,1894,50.2
+sex,female,1878,49.8
+diavcat3,No,2265,60.0
+diavcat3,Yes,1507,40.0
+magecat,20-29,2267,60.1
+magecat,<20,369,9.8
+magecat,>30,1136,30.1
+mbmi_cat,Normal,2007,53.2
+mbmi_cat,Obese,397,10.5
+mbmi_cat,Overweight,707,18.7
+mbmi_cat,Underweight,619,16.4
+mbmi_cat,missing,42,1.1
+maternal_education,more than 10 years,144,3.8
+maternal_education,none,823,21.8
+maternal_education,up to 10 years,2803,74.3
+maternal_education,missing,2,0.1
+morindcat,0,2832,75.1
+morindcat,male,749,19.9
+morindcat,>=2,191,5.1
+multiple,No,3694,97.9
+multiple,Yes,78,2.1
+season,dry,1757,46.6
+season,wet,2015,53.4

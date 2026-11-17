@@ -1,0 +1,37 @@
+{
+  "model_id": "site-bangladesh__constant__none",
+  "scope": "stratum",
+  "stratifier": "site",
+  "stratum": "Bangladesh",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": [],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "U", "U", "S", "S", "S", "S", "S", "S", "S", "W", "W", "W", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "S", "US", "UW", "USW", "D", "N", "U", "W", "US", "UW", "USW", "D", "N", "U", "S", "US", "UW", "USW", "D", "N", "U", "S", "W", "UW", "USW", "D", "N", "U", "S", "W", "US", "USW", "D", "N", "U", "S", "US", "UW", "D"]
+  },
+  "log_baseline_intensity": [-7.5690526839670742, -6.7876531051130522, -7.8620813622222281, -9.9496391981971293, -8.1419830214396463, -12.058575270109438, -9.8905105651959566, -12.791924232787473, -5.1457261239713468, -6.8727931912438054, -4.9258127773151283, -5.5566717092685014, -9.6210561313392411, -11.23177137577828, -6.1841771827505863, -9.0322746039759654, -9.9385517232394101, -5.979981383724728, -11.490318676359404, -12.665781139760842, -10.356746342781747, -4.1585830772971315, -8.2348340098630768, -10.367582481900099, -8.827458319733946, -5.1731768142234742, -10.262627916987489, -8.0398028119401754, -8.2879524850027426, -7.9671548886229369, -6.4535455406669806, -11.636817527917758, -8.0059594318138085, -6.6930747971308975, -9.550169488282398, -5.6521164622812314, -5.3451384797691155, -10.688635101278807, -6.9583098978835407, -6.9465634516244075, -6.0561333938728144, -8.222458155827697, -8.9901313181380633, -10.720324469479587, -10.822310468755999, -5.4331041109701452, -7.8608151271295164, -8.9183631013546982],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [],
+  "fit": {
+    "log_likelihood": -4916.1814077674899,
+    "AIC": 9928.3628155349707,
+    "n_estimated_parameters": 48,
+    "n_fixed_parameters": 0,
+    "n_children": 938,
+    "n_observations": 5193,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_SITE-Bangladesh__T1-00_T2-00_H_R1",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_baseline+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -4980.7096459885597,
+    "fitter_version": "v4",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

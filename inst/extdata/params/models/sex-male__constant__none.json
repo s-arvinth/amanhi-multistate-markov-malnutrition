@@ -1,0 +1,37 @@
+{
+  "model_id": "sex-male__constant__none",
+  "scope": "stratum",
+  "stratifier": "sex",
+  "stratum": "male",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": [],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "U", "U", "U", "U", "S", "S", "S", "S", "S", "S", "S", "S", "W", "W", "W", "W", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW", "USW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "S", "W", "US", "UW", "USW", "D", "L", "N", "U", "W", "US", "UW", "USW", "D", "L", "N", "U", "S", "US", "UW", "USW", "D", "L", "N", "U", "S", "W", "UW", "USW", "D", "L", "N", "U", "S", "W", "US", "USW", "D", "L", "N", "U", "S", "US", "UW", "D", "L"]
+  },
+  "log_baseline_intensity": [-7.9085224475934508, -6.4414263319619396, -7.3137517274618267, -9.2093428238826895, -8.1386481270824866, -13.107755566539504, -10.182460661179437, -9.9488459767067265, -5.0465861607413354, -6.4017461773572668, -10.379047633133366, -4.9907424576199331, -4.5064587392161091, -7.1030692168719742, -11.689654615042127, -9.4970824104946043, -6.0751953162555905, -8.5339033251643528, -11.498639363476865, -6.4422079129623082, -12.202947808827123, -13.773682172681568, -11.647342518084765, -10.494302245932483, -4.0195143892180205, -6.5787921091014576, -10.470420607396692, -9.8156105984198962, -5.3330249590171608, -10.71046726454632, -11.372155711111533, -10.034550373798545, -8.9537108108115238, -7.5253952178664818, -6.1903290812850962, -11.152252426358537, -9.3813827421776192, -6.2998187878796665, -9.2245291431640535, -9.4818800407714861, -5.4308619251734713, -5.0769297079598923, -9.3066524239553079, -8.5501991778443855, -6.4132332661734086, -6.3046493268194599, -8.89155931636191, -9.4058436790879192, -11.748005680895409, -10.566078653032138, -11.835394798538726, -5.2804764840701184, -7.3231653869099826, -9.1708718742348303, -8.9435722032286815],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [],
+  "fit": {
+    "log_likelihood": -10148.4952351314,
+    "AIC": 20406.990470262699,
+    "n_estimated_parameters": 55,
+    "n_fixed_parameters": 0,
+    "n_children": 1894,
+    "n_observations": 10217,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_baby_sex-1__T1-00_T2-00_H_R3",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_baseline+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -10286.7687723606,
+    "fitter_version": "v4",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

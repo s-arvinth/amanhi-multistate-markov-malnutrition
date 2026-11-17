@@ -1,0 +1,592 @@
+model_id,time_structure,profile_id,expected_undernourished_months
+pooled__constant__none,constant,mean,8.72873572107385
+pooled__constant__site,constant,mean,8.36724901325926
+pooled__constant__site,constant,site=Bangladesh,8.39157719150462
+pooled__constant__site,constant,site=Pakistan,9.39400345337472
+pooled__constant__site,constant,site=Tanzania,8.47046268830057
+pooled__constant__sex,constant,mean,8.68544713533534
+pooled__constant__sex,constant,sex=male,9.2726582745812
+pooled__constant__sex,constant,sex=female,8.21753542980255
+pooled__constant__site-sex,constant,mean,8.37883354239248
+pooled__constant__site-sex,constant,site=Bangladesh,8.38128379128158
+pooled__constant__site-sex,constant,site=Pakistan,9.3694754421716
+pooled__constant__site-sex,constant,site=Tanzania,8.43918966476325
+pooled__constant__site-sex,constant,sex=male,8.98163102424631
+pooled__constant__site-sex,constant,sex=female,7.84645200853614
+pooled__constant__edu,constant,mean,8.61951000541401
+pooled__constant__edu,constant,maternal_education=none,10.0161400527756
+pooled__constant__edu,constant,maternal_education=up to 10 years,8.48189226198195
+pooled__constant__edu,constant,maternal_education=more than 10 years,6.59348166861241
+pooled__constant__site-edu,constant,mean,8.30654488369285
+pooled__constant__site-edu,constant,site=Bangladesh,8.62990651300431
+pooled__constant__site-edu,constant,site=Pakistan,8.92168345111974
+pooled__constant__site-edu,constant,site=Tanzania,8.5265541958959
+pooled__constant__site-edu,constant,maternal_education=none,9.55717284425902
+pooled__constant__site-edu,constant,maternal_education=up to 10 years,8.14715291179945
+pooled__constant__site-edu,constant,maternal_education=more than 10 years,5.99424820519514
+pooled__constant__sex-edu,constant,mean,8.59522422527568
+pooled__constant__sex-edu,constant,sex=male,9.18249520011253
+pooled__constant__sex-edu,constant,sex=female,8.10553293248862
+pooled__constant__sex-edu,constant,maternal_education=none,9.98594050651346
+pooled__constant__sex-edu,constant,maternal_education=up to 10 years,8.45431973398708
+pooled__constant__sex-edu,constant,maternal_education=more than 10 years,6.56241799204491
+pooled__constant__site-sex-edu,constant,mean,8.28979797949201
+pooled__constant__site-sex-edu,constant,site=Bangladesh,8.69006499699892
+pooled__constant__site-sex-edu,constant,site=Pakistan,8.9184571111994
+pooled__constant__site-sex-edu,constant,site=Tanzania,8.55043391426892
+pooled__constant__site-sex-edu,constant,sex=male,8.90736084044753
+pooled__constant__site-sex-edu,constant,sex=female,7.75023490098332
+pooled__constant__site-sex-edu,constant,maternal_education=none,9.56128570227558
+pooled__constant__site-sex-edu,constant,maternal_education=up to 10 years,8.04861351916123
+pooled__constant__site-sex-edu,constant,maternal_education=more than 10 years,6.05336836881989
+pooled__constant__season,constant,mean,8.72963536582197
+pooled__constant__season,constant,season=dry,8.81491230290554
+pooled__constant__season,constant,season=wet,8.6761041046024
+pooled__constant__site-season,constant,mean,8.3275749260259
+pooled__constant__site-season,constant,site=Bangladesh,8.3738378122499
+pooled__constant__site-season,constant,site=Pakistan,9.20941107891721
+pooled__constant__site-season,constant,site=Tanzania,8.49941362708988
+pooled__constant__site-season,constant,season=dry,8.32511279447736
+pooled__constant__site-season,constant,season=wet,8.40215465668965
+pooled__constant__sex-season,constant,mean,8.7136090804257
+pooled__constant__sex-season,constant,sex=male,9.28828682597192
+pooled__constant__sex-season,constant,sex=female,8.21468993184161
+pooled__constant__sex-season,constant,season=dry,8.78697191782274
+pooled__constant__sex-season,constant,season=wet,8.65112089883162
+pooled__constant__site-sex-season,constant,mean,8.33101036464503
+pooled__constant__site-sex-season,constant,site=Bangladesh,8.29382991122529
+pooled__constant__site-sex-season,constant,site=Pakistan,9.16356950631677
+pooled__constant__site-sex-season,constant,site=Tanzania,8.47693999942232
+pooled__constant__site-sex-season,constant,sex=male,8.94245360560497
+pooled__constant__site-sex-season,constant,sex=female,7.80401269225475
+pooled__constant__site-sex-season,constant,season=dry,8.33780902157127
+pooled__constant__site-sex-season,constant,season=wet,8.38374793900385
+pooled__constant__edu-season,constant,mean,8.69348194372308
+pooled__constant__edu-season,constant,maternal_education=none,10.0249548272753
+pooled__constant__edu-season,constant,maternal_education=up to 10 years,8.48585555754595
+pooled__constant__edu-season,constant,maternal_education=more than 10 years,6.4333805399569
+pooled__constant__edu-season,constant,season=dry,8.7679440832367
+pooled__constant__edu-season,constant,season=wet,8.65674755367062
+pooled__constant__site-edu-season,constant,mean,8.27670764849432
+pooled__constant__site-edu-season,constant,site=Bangladesh,8.57198143282933
+pooled__constant__site-edu-season,constant,site=Pakistan,8.78315369870911
+pooled__constant__site-edu-season,constant,site=Tanzania,8.63929815264563
+pooled__constant__site-edu-season,constant,maternal_education=none,9.5536658997983
+pooled__constant__site-edu-season,constant,maternal_education=up to 10 years,8.08483567921455
+pooled__constant__site-edu-season,constant,maternal_education=more than 10 years,5.8761320061339
+pooled__constant__site-edu-season,constant,season=dry,8.29411923925491
+pooled__constant__site-edu-season,constant,season=wet,8.35932549534504
+pooled__constant__sex-edu-season,constant,mean,8.66412343227003
+pooled__constant__sex-edu-season,constant,sex=male,9.24908667159095
+pooled__constant__sex-edu-season,constant,sex=female,8.16517036231522
+pooled__constant__sex-edu-season,constant,maternal_education=none,9.96058046211082
+pooled__constant__sex-edu-season,constant,maternal_education=up to 10 years,8.44856086184584
+pooled__constant__sex-edu-season,constant,maternal_education=more than 10 years,6.54131757549054
+pooled__constant__sex-edu-season,constant,season=dry,8.74926346865516
+pooled__constant__sex-edu-season,constant,season=wet,8.64947802430509
+pooled__constant__site-sex-edu-season,constant,mean,8.24709284159481
+pooled__constant__site-sex-edu-season,constant,site=Bangladesh,8.52898265524826
+pooled__constant__site-sex-edu-season,constant,site=Pakistan,8.72965494990273
+pooled__constant__site-sex-edu-season,constant,site=Tanzania,8.65880728026431
+pooled__constant__site-sex-edu-season,constant,sex=male,8.84753148526798
+pooled__constant__site-sex-edu-season,constant,sex=female,7.6849083880996
+pooled__constant__site-sex-edu-season,constant,maternal_education=none,9.49161502447209
+pooled__constant__site-sex-edu-season,constant,maternal_education=up to 10 years,8.0789938593306
+pooled__constant__site-sex-edu-season,constant,maternal_education=more than 10 years,5.91701811537562
+pooled__constant__site-sex-edu-season,constant,season=dry,8.27138023461766
+pooled__constant__site-sex-edu-season,constant,season=wet,8.28811862491765
+pooled__constant__birth,constant,mean,8.91675714840991
+pooled__constant__birth,constant,birth_category=preterm SGA,14.9092395928667
+pooled__constant__birth,constant,birth_category=preterm AGA,10.1211632294893
+pooled__constant__birth,constant,birth_category=term SGA,11.0744101197243
+pooled__constant__birth,constant,birth_category=term AGA,7.81022902833468
+pooled__constant__site-birth,constant,mean,8.3068179433254
+pooled__constant__site-birth,constant,site=Bangladesh,7.84176791773292
+pooled__constant__site-birth,constant,site=Pakistan,9.09865052361815
+pooled__constant__site-birth,constant,site=Tanzania,9.12954486377371
+pooled__constant__site-birth,constant,birth_category=preterm SGA,15.0359382584812
+pooled__constant__site-birth,constant,birth_category=preterm AGA,9.54302142466752
+pooled__constant__site-birth,constant,birth_category=term SGA,11.1163938082976
+pooled__constant__site-birth,constant,birth_category=term AGA,7.20350604436323
+pooled__constant__sex-birth,constant,mean,8.88806661757853
+pooled__constant__sex-birth,constant,sex=male,9.49157155668149
+pooled__constant__sex-birth,constant,sex=female,8.36754002669554
+pooled__constant__sex-birth,constant,birth_category=preterm SGA,14.7373687777473
+pooled__constant__sex-birth,constant,birth_category=preterm AGA,10.0703198717649
+pooled__constant__sex-birth,constant,birth_category=term SGA,11.1164028610438
+pooled__constant__sex-birth,constant,birth_category=term AGA,7.77951662178666
+pooled__constant__site-sex-birth,constant,mean,8.12161281951818
+pooled__constant__site-sex-birth,constant,site=Bangladesh,7.67871899166656
+pooled__constant__site-sex-birth,constant,site=Pakistan,8.84889375675806
+pooled__constant__site-sex-birth,constant,site=Tanzania,9.05376674397657
+pooled__constant__site-sex-birth,constant,sex=male,8.83915019308676
+pooled__constant__site-sex-birth,constant,sex=female,7.51987230779728
+pooled__constant__site-sex-birth,constant,birth_category=preterm SGA,14.296459539128
+pooled__constant__site-sex-birth,constant,birth_category=preterm AGA,9.52392008460019
+pooled__constant__site-sex-birth,constant,birth_category=term SGA,11.2725980505191
+pooled__constant__site-sex-birth,constant,birth_category=term AGA,7.07006135819344
+pooled__constant__edu-birth,constant,mean,8.759900361957
+pooled__constant__edu-birth,constant,maternal_education=none,10.2245356982427
+pooled__constant__edu-birth,constant,maternal_education=up to 10 years,8.65476507897896
+pooled__constant__edu-birth,constant,maternal_education=more than 10 years,6.02515725766711
+pooled__constant__edu-birth,constant,birth_category=preterm SGA,14.5928578088142
+pooled__constant__edu-birth,constant,birth_category=preterm AGA,9.91542367890283
+pooled__constant__edu-birth,constant,birth_category=term SGA,11.0207803055519
+pooled__constant__edu-birth,constant,birth_category=term AGA,7.68653534332574
+pooled__constant__site-edu-birth,constant,mean,8.19630222958055
+pooled__constant__site-edu-birth,constant,site=Bangladesh,8.0956530555534
+pooled__constant__site-edu-birth,constant,site=Pakistan,8.6906682467187
+pooled__constant__site-edu-birth,constant,site=Tanzania,9.33218706394934
+pooled__constant__site-edu-birth,constant,maternal_education=none,9.45840319778345
+pooled__constant__site-edu-birth,constant,maternal_education=up to 10 years,8.04287923232616
+pooled__constant__site-edu-birth,constant,maternal_education=more than 10 years,5.45299545741825
+pooled__constant__site-edu-birth,constant,birth_category=preterm SGA,13.7064884801164
+pooled__constant__site-edu-birth,constant,birth_category=preterm AGA,9.24640380832429
+pooled__constant__site-edu-birth,constant,birth_category=term SGA,11.0139379180925
+pooled__constant__site-edu-birth,constant,birth_category=term AGA,7.02392969297565
+pooled__constant__sex-edu-birth,constant,mean,8.78966765565336
+pooled__constant__sex-edu-birth,constant,sex=male,9.397386867037
+pooled__constant__sex-edu-birth,constant,sex=female,8.24349766471439
+pooled__constant__sex-edu-birth,constant,maternal_education=none,10.2387116661733
+pooled__constant__sex-edu-birth,constant,maternal_education=up to 10 years,8.66142899731345
+pooled__constant__sex-edu-birth,constant,maternal_education=more than 10 years,6.03663058524708
+pooled__constant__sex-edu-birth,constant,birth_category=preterm SGA,14.4233167491805
+pooled__constant__sex-edu-birth,constant,birth_category=preterm AGA,9.88325692656639
+pooled__constant__sex-edu-birth,constant,birth_category=term SGA,11.1121953852242
+pooled__constant__sex-edu-birth,constant,birth_category=term AGA,7.67598293133697
+pooled__constant__site-sex-edu-birth,constant,mean,8.19533941816316
+pooled__constant__site-sex-edu-birth,constant,site=Bangladesh,8.05690254636092
+pooled__constant__site-sex-edu-birth,constant,site=Pakistan,8.69772654948139
+pooled__constant__site-sex-edu-birth,constant,site=Tanzania,9.35052374270187
+pooled__constant__site-sex-edu-birth,constant,sex=male,8.86859624448711
+pooled__constant__site-sex-edu-birth,constant,sex=female,7.6182593372455
+pooled__constant__site-sex-edu-birth,constant,maternal_education=none,9.49542054811087
+pooled__constant__site-sex-edu-birth,constant,maternal_education=up to 10 years,8.0446332452723
+pooled__constant__site-sex-edu-birth,constant,maternal_education=more than 10 years,5.52677174102401
+pooled__constant__site-sex-edu-birth,constant,birth_category=preterm SGA,13.6793942696271
+pooled__constant__site-sex-edu-birth,constant,birth_category=preterm AGA,9.17028433958277
+pooled__constant__site-sex-edu-birth,constant,birth_category=term SGA,11.1201982598997
+pooled__constant__site-sex-edu-birth,constant,birth_category=term AGA,6.97682189748795
+pooled__constant__season-birth,constant,mean,8.8395454526312
+pooled__constant__season-birth,constant,season=dry,8.9672111809078
+pooled__constant__season-birth,constant,season=wet,8.79216778758492
+pooled__constant__season-birth,constant,birth_category=preterm SGA,14.6664912196941
+pooled__constant__season-birth,constant,birth_category=preterm AGA,10.0804159603198
+pooled__constant__season-birth,constant,birth_category=term SGA,11.045760319077
+pooled__constant__season-birth,constant,birth_category=term AGA,7.79769200292463
+pooled__constant__site-season-birth,constant,mean,8.22449312221435
+pooled__constant__site-season-birth,constant,site=Bangladesh,7.6827664319618
+pooled__constant__site-season-birth,constant,site=Pakistan,8.84759540077213
+pooled__constant__site-season-birth,constant,site=Tanzania,9.08242175061042
+pooled__constant__site-season-birth,constant,season=dry,8.16049208980097
+pooled__constant__site-season-birth,constant,season=wet,8.27580895762408
+pooled__constant__site-season-birth,constant,birth_category=preterm SGA,14.9288995413772
+pooled__constant__site-season-birth,constant,birth_category=preterm AGA,9.48095431762062
+pooled__constant__site-season-birth,constant,birth_category=term SGA,11.2680987401656
+pooled__constant__site-season-birth,constant,birth_category=term AGA,7.2406084560326
+pooled__constant__sex-season-birth,constant,mean,8.81793745180096
+pooled__constant__sex-season-birth,constant,sex=male,9.42605621708031
+pooled__constant__sex-season-birth,constant,sex=female,8.2920062881706
+pooled__constant__sex-season-birth,constant,season=dry,8.93687488359942
+pooled__constant__sex-season-birth,constant,season=wet,8.76543067003024
+pooled__constant__sex-season-birth,constant,birth_category=preterm SGA,14.7354451378439
+pooled__constant__sex-season-birth,constant,birth_category=preterm AGA,10.0743813196337
+pooled__constant__sex-season-birth,constant,birth_category=term SGA,11.0749760457356
+pooled__constant__sex-season-birth,constant,birth_category=term AGA,7.76276412221276
+pooled__constant__site-sex-season-birth,constant,mean,8.07544619415998
+pooled__constant__site-sex-season-birth,constant,site=Bangladesh,7.50894330314183
+pooled__constant__site-sex-season-birth,constant,site=Pakistan,8.68912822460518
+pooled__constant__site-sex-season-birth,constant,site=Tanzania,9.04814430177142
+pooled__constant__site-sex-season-birth,constant,sex=male,8.75195991162915
+pooled__constant__site-sex-season-birth,constant,sex=female,7.48387125577732
+pooled__constant__site-sex-season-birth,constant,season=dry,8.04875417199895
+pooled__constant__site-sex-season-birth,constant,season=wet,8.15951588741516
+pooled__constant__site-sex-season-birth,constant,birth_category=preterm SGA,13.9797279746876
+pooled__constant__site-sex-season-birth,constant,birth_category=preterm AGA,9.36180355351073
+pooled__constant__site-sex-season-birth,constant,birth_category=term SGA,11.3331071034526
+pooled__constant__site-sex-season-birth,constant,birth_category=term AGA,7.07571034475342
+pooled__constant__edu-season-birth,constant,mean,8.7760768491375
+pooled__constant__edu-season-birth,constant,maternal_education=none,10.1422836724712
+pooled__constant__edu-season-birth,constant,maternal_education=up to 10 years,8.60019839853873
+pooled__constant__edu-season-birth,constant,maternal_education=more than 10 years,5.92813150435273
+pooled__constant__edu-season-birth,constant,season=dry,8.89929286831886
+pooled__constant__edu-season-birth,constant,season=wet,8.75840074664258
+pooled__constant__edu-season-birth,constant,birth_category=preterm SGA,14.6881165320367
+pooled__constant__edu-season-birth,constant,birth_category=preterm AGA,9.88625410878304
+pooled__constant__edu-season-birth,constant,birth_category=term SGA,11.1035752715824
+pooled__constant__edu-season-birth,constant,birth_category=term AGA,7.71904054387454
+pooled__constant__site-edu-season-birth,constant,mean,8.18081135746909
+pooled__constant__site-edu-season-birth,constant,site=Bangladesh,7.9485096992269
+pooled__constant__site-edu-season-birth,constant,site=Pakistan,8.53876080980083
+pooled__constant__site-edu-season-birth,constant,site=Tanzania,9.2498875874698
+pooled__constant__site-edu-season-birth,constant,maternal_education=none,9.32178877197136
+pooled__constant__site-edu-season-birth,constant,maternal_education=up to 10 years,8.03405754820746
+pooled__constant__site-edu-season-birth,constant,maternal_education=more than 10 years,4.97586108820342
+pooled__constant__site-edu-season-birth,constant,season=dry,8.17329289105413
+pooled__constant__site-edu-season-birth,constant,season=wet,8.24145854871456
+pooled__constant__site-edu-season-birth,constant,birth_category=preterm SGA,14.3356030757198
+pooled__constant__site-edu-season-birth,constant,birth_category=preterm AGA,9.35861677995078
+pooled__constant__site-edu-season-birth,constant,birth_category=term SGA,11.1596146986141
+pooled__constant__site-edu-season-birth,constant,birth_category=term AGA,7.1514632816178
+pooled__constant__sex-edu-season-birth,constant,mean,8.74292269451557
+pooled__constant__sex-edu-season-birth,constant,sex=male,9.36898595075748
+pooled__constant__sex-edu-season-birth,constant,sex=female,8.19032762464689
+pooled__constant__sex-edu-season-birth,constant,maternal_education=none,9.9839740703358
+pooled__constant__sex-edu-season-birth,constant,maternal_education=up to 10 years,8.57322168321734
+pooled__constant__sex-edu-season-birth,constant,maternal_education=more than 10 years,5.99132731751951
+pooled__constant__sex-edu-season-birth,constant,season=dry,8.8442407367304
+pooled__constant__sex-edu-season-birth,constant,season=wet,8.73486690761662
+pooled__constant__sex-edu-season-birth,constant,birth_category=preterm SGA,14.5981229866956
+pooled__constant__sex-edu-season-birth,constant,birth_category=preterm AGA,9.80927170641925
+pooled__constant__sex-edu-season-birth,constant,birth_category=term SGA,11.166312682461
+pooled__constant__sex-edu-season-birth,constant,birth_category=term AGA,7.701794571219
+pooled__constant__site-sex-edu-season-birth,constant,mean,8.26308830213804
+pooled__constant__site-sex-edu-season-birth,constant,site=Bangladesh,7.94926739212485
+pooled__constant__site-sex-edu-season-birth,constant,site=Pakistan,8.78982483755386
+pooled__constant__site-sex-edu-season-birth,constant,site=Tanzania,9.29510951073132
+pooled__constant__site-sex-edu-season-birth,constant,sex=male,8.89158868586718
+pooled__constant__site-sex-edu-season-birth,constant,sex=female,7.70534087495973
+pooled__constant__site-sex-edu-season-birth,constant,maternal_education=none,9.4014596445582
+pooled__constant__site-sex-edu-season-birth,constant,maternal_education=up to 10 years,8.0237796264688
+pooled__constant__site-sex-edu-season-birth,constant,maternal_education=more than 10 years,4.86653047504552
+pooled__constant__site-sex-edu-season-birth,constant,season=dry,8.29182053010811
+pooled__constant__site-sex-edu-season-birth,constant,season=wet,8.27317150539734
+pooled__constant__site-sex-edu-season-birth,constant,birth_category=preterm SGA,14.3100576304739
+pooled__constant__site-sex-edu-season-birth,constant,birth_category=preterm AGA,9.27341591031556
+pooled__constant__site-sex-edu-season-birth,constant,birth_category=term SGA,11.4469625838735
+pooled__constant__site-sex-edu-season-birth,constant,birth_category=term AGA,7.20224102622746
+pooled__age_3_6_12_18__none,age_3_6_12_18,mean,9.10170924836433
+pooled__age_3_6_12_18__site,age_3_6_12_18,mean,8.76644185778352
+pooled__age_3_6_12_18__site,age_3_6_12_18,site=Bangladesh,8.70807021548339
+pooled__age_3_6_12_18__site,age_3_6_12_18,site=Pakistan,9.5220796902532
+pooled__age_3_6_12_18__site,age_3_6_12_18,site=Tanzania,9.08728467134392
+pooled__age_3_6_12_18__sex,age_3_6_12_18,mean,8.96203704378383
+pooled__age_3_6_12_18__sex,age_3_6_12_18,sex=male,9.65583434697242
+pooled__age_3_6_12_18__sex,age_3_6_12_18,sex=female,8.59322409742238
+pooled__age_3_6_12_18__site-sex,age_3_6_12_18,mean,8.75014150564745
+pooled__age_3_6_12_18__site-sex,age_3_6_12_18,site=Bangladesh,8.37720743738409
+pooled__age_3_6_12_18__site-sex,age_3_6_12_18,site=Pakistan,9.07585842583632
+pooled__age_3_6_12_18__site-sex,age_3_6_12_18,site=Tanzania,9.0641896509616
+pooled__age_3_6_12_18__site-sex,age_3_6_12_18,sex=male,9.51057619698875
+pooled__age_3_6_12_18__site-sex,age_3_6_12_18,sex=female,8.05423496963252
+pooled__age_3_6_12_18__edu,age_3_6_12_18,mean,8.94469301592548
+pooled__age_3_6_12_18__edu,age_3_6_12_18,maternal_education=none,10.2702031162983
+pooled__age_3_6_12_18__edu,age_3_6_12_18,maternal_education=up to 10 years,8.91027771154294
+pooled__age_3_6_12_18__edu,age_3_6_12_18,maternal_education=more than 10 years,7.15245475652999
+pooled__age_3_6_12_18__season,age_3_6_12_18,mean,8.99994896112532
+pooled__age_3_6_12_18__season,age_3_6_12_18,season=dry,9.13858080274712
+pooled__age_3_6_12_18__season,age_3_6_12_18,season=wet,9.08716394769991
+pooled__age_3_6_12_18__birth,age_3_6_12_18,mean,8.83765638293803
+pooled__age_3_6_12_18__birth,age_3_6_12_18,birth_category=preterm SGA,15.6199151650449
+pooled__age_3_6_12_18__birth,age_3_6_12_18,birth_category=preterm AGA,10.1486715708243
+pooled__age_3_6_12_18__birth,age_3_6_12_18,birth_category=term SGA,11.6477031338704
+pooled__age_3_6_12_18__birth,age_3_6_12_18,birth_category=term AGA,8.24716876376321
+pooled__age_3_6_12_18__sex-birth,age_3_6_12_18,mean,8.76568887919167
+pooled__age_3_6_12_18__sex-birth,age_3_6_12_18,sex=male,9.4889077267542
+pooled__age_3_6_12_18__sex-birth,age_3_6_12_18,sex=female,8.15222586644718
+pooled__age_3_6_12_18__sex-birth,age_3_6_12_18,birth_category=preterm SGA,15.4370460659914
+pooled__age_3_6_12_18__sex-birth,age_3_6_12_18,birth_category=preterm AGA,10.0779074857916
+pooled__age_3_6_12_18__sex-birth,age_3_6_12_18,birth_category=term SGA,11.5179926775852
+pooled__age_3_6_12_18__sex-birth,age_3_6_12_18,birth_category=term AGA,8.18651543662354
+pooled__age_6_12__none,age_6_12,mean,9.17086548904901
+pooled__age_6_12__site,age_6_12,mean,8.69447460852308
+pooled__age_6_12__site,age_6_12,site=Bangladesh,8.86165819130044
+pooled__age_6_12__site,age_6_12,site=Pakistan,9.61273467397428
+pooled__age_6_12__site,age_6_12,site=Tanzania,9.06807518325556
+pooled__age_6_12__sex,age_6_12,mean,9.03940495868993
+pooled__age_6_12__sex,age_6_12,sex=male,9.68168222954428
+pooled__age_6_12__sex,age_6_12,sex=female,8.70906034632219
+pooled__age_6_12__site-sex,age_6_12,mean,8.68882963532032
+pooled__age_6_12__site-sex,age_6_12,site=Bangladesh,8.4086404114151
+pooled__age_6_12__site-sex,age_6_12,site=Pakistan,9.29913360679593
+pooled__age_6_12__site-sex,age_6_12,site=Tanzania,9.01787229607146
+pooled__age_6_12__site-sex,age_6_12,sex=male,9.4518732397131
+pooled__age_6_12__site-sex,age_6_12,sex=female,8.03752026066533
+pooled__age_6_12__edu,age_6_12,mean,9.08320445793641
+pooled__age_6_12__edu,age_6_12,maternal_education=none,10.3706146321155
+pooled__age_6_12__edu,age_6_12,maternal_education=up to 10 years,8.97430823434081
+pooled__age_6_12__edu,age_6_12,maternal_education=more than 10 years,7.04512482960189
+pooled__age_6_12__site-edu,age_6_12,mean,8.90807531712076
+pooled__age_6_12__site-edu,age_6_12,site=Bangladesh,9.0451135453617
+pooled__age_6_12__site-edu,age_6_12,site=Pakistan,9.0625831402156
+pooled__age_6_12__site-edu,age_6_12,site=Tanzania,9.13267148556653
+pooled__age_6_12__site-edu,age_6_12,maternal_education=none,10.2470673609326
+pooled__age_6_12__site-edu,age_6_12,maternal_education=up to 10 years,8.80216694398563
+pooled__age_6_12__site-edu,age_6_12,maternal_education=more than 10 years,6.3555410615299
+pooled__age_6_12__sex-edu,age_6_12,mean,8.99369796200828
+pooled__age_6_12__sex-edu,age_6_12,sex=male,9.65231000101825
+pooled__age_6_12__sex-edu,age_6_12,sex=female,8.6305413695881
+pooled__age_6_12__sex-edu,age_6_12,maternal_education=none,10.174533093313
+pooled__age_6_12__sex-edu,age_6_12,maternal_education=up to 10 years,8.86526403180451
+pooled__age_6_12__sex-edu,age_6_12,maternal_education=more than 10 years,6.7449400608471
+pooled__age_6_12__season,age_6_12,mean,9.09196032856132
+pooled__age_6_12__season,age_6_12,season=dry,9.21493120040038
+pooled__age_6_12__season,age_6_12,season=wet,9.15108199717146
+pooled__age_6_12__site-season,age_6_12,mean,8.7051973150605
+pooled__age_6_12__site-season,age_6_12,site=Bangladesh,8.73829589366031
+pooled__age_6_12__site-season,age_6_12,site=Pakistan,9.39596945956318
+pooled__age_6_12__site-season,age_6_12,site=Tanzania,8.94535166841421
+pooled__age_6_12__site-season,age_6_12,season=dry,8.72808970881709
+pooled__age_6_12__site-season,age_6_12,season=wet,8.82462664603575
+pooled__age_6_12__sex-season,age_6_12,mean,8.98272752840638
+pooled__age_6_12__sex-season,age_6_12,sex=male,9.64955755167591
+pooled__age_6_12__sex-season,age_6_12,sex=female,8.6279768431429
+pooled__age_6_12__sex-season,age_6_12,season=dry,9.08774739181788
+pooled__age_6_12__sex-season,age_6_12,season=wet,9.00379075026483
+pooled__age_6_12__site-sex-season,age_6_12,mean,8.6508011996769
+pooled__age_6_12__site-sex-season,age_6_12,site=Bangladesh,8.42658064094017
+pooled__age_6_12__site-sex-season,age_6_12,site=Pakistan,9.18738582364933
+pooled__age_6_12__site-sex-season,age_6_12,site=Tanzania,8.87926064392981
+pooled__age_6_12__site-sex-season,age_6_12,sex=male,9.3849321585826
+pooled__age_6_12__site-sex-season,age_6_12,sex=female,8.01400475472947
+pooled__age_6_12__site-sex-season,age_6_12,season=dry,8.78327036564423
+pooled__age_6_12__site-sex-season,age_6_12,season=wet,8.67694280689543
+pooled__age_6_12__edu-season,age_6_12,mean,8.99828072458374
+pooled__age_6_12__edu-season,age_6_12,maternal_education=none,10.2476939512276
+pooled__age_6_12__edu-season,age_6_12,maternal_education=up to 10 years,8.95934643643006
+pooled__age_6_12__edu-season,age_6_12,maternal_education=more than 10 years,6.78155450021637
+pooled__age_6_12__edu-season,age_6_12,season=dry,9.01193694213723
+pooled__age_6_12__edu-season,age_6_12,season=wet,9.06597357247928
+pooled__age_6_12__sex-edu-season,age_6_12,mean,8.89898160880452
+pooled__age_6_12__sex-edu-season,age_6_12,sex=male,9.58781203173593
+pooled__age_6_12__sex-edu-season,age_6_12,sex=female,8.53190492122902
+pooled__age_6_12__sex-edu-season,age_6_12,maternal_education=none,10.1061274439211
+pooled__age_6_12__sex-edu-season,age_6_12,maternal_education=up to 10 years,8.85674276716005
+pooled__age_6_12__sex-edu-season,age_6_12,maternal_education=more than 10 years,6.63229433723795
+pooled__age_6_12__sex-edu-season,age_6_12,season=dry,8.87881982376808
+pooled__age_6_12__sex-edu-season,age_6_12,season=wet,8.95531852588012
+pooled__age_6_12__site-sex-edu-season,age_6_12,mean,8.58510063242042
+pooled__age_6_12__site-sex-edu-season,age_6_12,site=Bangladesh,8.63583087732348
+pooled__age_6_12__site-sex-edu-season,age_6_12,site=Pakistan,8.65431266403357
+pooled__age_6_12__site-sex-edu-season,age_6_12,site=Tanzania,8.92178414843339
+pooled__age_6_12__site-sex-edu-season,age_6_12,sex=male,9.3418741130633
+pooled__age_6_12__site-sex-edu-season,age_6_12,sex=female,7.88889482429682
+pooled__age_6_12__site-sex-edu-season,age_6_12,maternal_education=none,9.80256730035942
+pooled__age_6_12__site-sex-edu-season,age_6_12,maternal_education=up to 10 years,8.43164713126914
+pooled__age_6_12__site-sex-edu-season,age_6_12,maternal_education=more than 10 years,6.34951005337482
+pooled__age_6_12__site-sex-edu-season,age_6_12,season=dry,8.7659332400197
+pooled__age_6_12__site-sex-edu-season,age_6_12,season=wet,8.6716136670818
+pooled__age_6_12__birth,age_6_12,mean,8.87824850427514
+pooled__age_6_12__birth,age_6_12,birth_category=preterm SGA,15.9044752203548
+pooled__age_6_12__birth,age_6_12,birth_category=preterm AGA,10.2397946368746
+pooled__age_6_12__birth,age_6_12,birth_category=term SGA,11.8915301188521
+pooled__age_6_12__birth,age_6_12,birth_category=term AGA,8.22017277186661
+pooled__age_6_12__site-birth,age_6_12,mean,8.47279588361906
+pooled__age_6_12__site-birth,age_6_12,site=Bangladesh,8.01590923961031
+pooled__age_6_12__site-birth,age_6_12,site=Pakistan,8.74849046994836
+pooled__age_6_12__site-birth,age_6_12,site=Tanzania,9.81506047795126
+pooled__age_6_12__site-birth,age_6_12,birth_category=preterm SGA,16.126503097518
+pooled__age_6_12__site-birth,age_6_12,birth_category=preterm AGA,9.38200060234678
+pooled__age_6_12__site-birth,age_6_12,birth_category=term SGA,11.5981857711966
+pooled__age_6_12__site-birth,age_6_12,birth_category=term AGA,7.51912716420172
+pooled__age_6_12__sex-birth,age_6_12,mean,8.95959966421006
+pooled__age_6_12__sex-birth,age_6_12,sex=male,9.6355849000641
+pooled__age_6_12__sex-birth,age_6_12,sex=female,8.43445204738279
+pooled__age_6_12__sex-birth,age_6_12,birth_category=preterm SGA,15.9186019480875
+pooled__age_6_12__sex-birth,age_6_12,birth_category=preterm AGA,9.96743788429233
+pooled__age_6_12__sex-birth,age_6_12,birth_category=term SGA,11.7013677425162
+pooled__age_6_12__sex-birth,age_6_12,birth_category=term AGA,8.18535521842656
+pooled__age_6_12__site-sex-birth,age_6_12,mean,8.28537860463281
+pooled__age_6_12__site-sex-birth,age_6_12,site=Bangladesh,7.8149154130594
+pooled__age_6_12__site-sex-birth,age_6_12,site=Pakistan,8.5923891586663
+pooled__age_6_12__site-sex-birth,age_6_12,site=Tanzania,9.67326645301788
+pooled__age_6_12__site-sex-birth,age_6_12,sex=male,9.122909782913
+pooled__age_6_12__site-sex-birth,age_6_12,sex=female,7.52328663922241
+pooled__age_6_12__site-sex-birth,age_6_12,birth_category=preterm SGA,15.5351815924002
+pooled__age_6_12__site-sex-birth,age_6_12,birth_category=preterm AGA,9.28591888340546
+pooled__age_6_12__site-sex-birth,age_6_12,birth_category=term SGA,11.1687046970251
+pooled__age_6_12__site-sex-birth,age_6_12,birth_category=term AGA,7.38796177022678
+pooled__age_6_12__edu-birth,age_6_12,mean,8.96688563696213
+pooled__age_6_12__edu-birth,age_6_12,maternal_education=none,9.94026310847488
+pooled__age_6_12__edu-birth,age_6_12,maternal_education=up to 10 years,8.85693005198778
+pooled__age_6_12__edu-birth,age_6_12,maternal_education=more than 10 years,6.00547528612123
+pooled__age_6_12__edu-birth,age_6_12,birth_category=preterm SGA,15.9477057773258
+pooled__age_6_12__edu-birth,age_6_12,birth_category=preterm AGA,9.88613545972423
+pooled__age_6_12__edu-birth,age_6_12,birth_category=term SGA,11.9414250956636
+pooled__age_6_12__edu-birth,age_6_12,birth_category=term AGA,8.24467732532846
+pooled__age_6_12__sex-edu-birth,age_6_12,mean,9.11891322702919
+pooled__age_6_12__sex-edu-birth,age_6_12,sex=male,9.79714153761634
+pooled__age_6_12__sex-edu-birth,age_6_12,sex=female,8.54064441017113
+pooled__age_6_12__sex-edu-birth,age_6_12,maternal_education=none,10.2521324077335
+pooled__age_6_12__sex-edu-birth,age_6_12,maternal_education=up to 10 years,8.97624969691032
+pooled__age_6_12__sex-edu-birth,age_6_12,maternal_education=more than 10 years,6.2197681700831
+pooled__age_6_12__sex-edu-birth,age_6_12,birth_category=preterm SGA,15.8527298288109
+pooled__age_6_12__sex-edu-birth,age_6_12,birth_category=preterm AGA,9.94945227991889
+pooled__age_6_12__sex-edu-birth,age_6_12,birth_category=term SGA,11.8599260001221
+pooled__age_6_12__sex-edu-birth,age_6_12,birth_category=term AGA,8.20781372202791
+pooled__age_6_12__season-birth,age_6_12,mean,8.95481937062988
+pooled__age_6_12__season-birth,age_6_12,season=dry,9.22051262393519
+pooled__age_6_12__season-birth,age_6_12,season=wet,8.9389053829179
+pooled__age_6_12__season-birth,age_6_12,birth_category=preterm SGA,15.6680131137092
+pooled__age_6_12__season-birth,age_6_12,birth_category=preterm AGA,10.0114278650606
+pooled__age_6_12__season-birth,age_6_12,birth_category=term SGA,11.7260446990463
+pooled__age_6_12__season-birth,age_6_12,birth_category=term AGA,8.14543200403863
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,mean,8.71512530119725
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,site=Bangladesh,8.26196833663214
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,site=Pakistan,8.60086455256605
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,site=Tanzania,9.64717329598516
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,sex=male,9.53236518146744
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,sex=female,7.95314262480436
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,maternal_education=none,9.91305068740383
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,maternal_education=up to 10 years,8.37422157691032
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,maternal_education=more than 10 years,5.4094606669663
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,season=dry,9.02362721523929
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,season=wet,8.60070738796464
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,birth_category=preterm SGA,15.8075596788454
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,birth_category=preterm AGA,9.50427852215562
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,birth_category=term SGA,11.9508818101619
+pooled__age_6_12__site-sex-edu-season-birth,age_6_12,birth_category=term AGA,7.74611221450568
+sex-male__constant__none,constant,mean,9.26386033264294
+sex-male__constant__site-edu-season-birth,constant,mean,8.60492079780911
+sex-male__constant__site-edu-season-birth,constant,site=Bangladesh,7.86976309615781
+sex-male__constant__site-edu-season-birth,constant,site=Pakistan,7.84674054939364
+sex-male__constant__site-edu-season-birth,constant,site=Tanzania,10.3442594775733
+sex-male__constant__site-edu-season-birth,constant,maternal_education=none,9.62673030946121
+sex-male__constant__site-edu-season-birth,constant,maternal_education=up to 10 years,8.2676261039851
+sex-male__constant__site-edu-season-birth,constant,maternal_education=more than 10 years,6.20760183781045
+sex-male__constant__site-edu-season-birth,constant,season=dry,8.84216772857932
+sex-male__constant__site-edu-season-birth,constant,season=wet,8.46565267241576
+sex-male__constant__site-edu-season-birth,constant,birth_category=preterm SGA,16.9751146315211
+sex-male__constant__site-edu-season-birth,constant,birth_category=preterm AGA,10.6883570171135
+sex-male__constant__site-edu-season-birth,constant,birth_category=term SGA,12.5611068823687
+sex-male__constant__site-edu-season-birth,constant,birth_category=term AGA,7.56163996715337
+sex-female__constant__none,constant,mean,8.22530260818257
+sex-female__constant__site-edu-season-birth,constant,mean,7.81573089060002
+sex-female__constant__site-edu-season-birth,constant,site=Bangladesh,8.08596624555928
+sex-female__constant__site-edu-season-birth,constant,site=Pakistan,8.13402379739364
+sex-female__constant__site-edu-season-birth,constant,site=Tanzania,8.14260464675081
+sex-female__constant__site-edu-season-birth,constant,maternal_education=none,9.05274713963992
+sex-female__constant__site-edu-season-birth,constant,maternal_education=up to 10 years,7.56516132570728
+sex-female__constant__site-edu-season-birth,constant,maternal_education=more than 10 years,4.74385331726197
+sex-female__constant__site-edu-season-birth,constant,season=dry,7.8696906174784
+sex-female__constant__site-edu-season-birth,constant,season=wet,7.72734720099493
+sex-female__constant__site-edu-season-birth,constant,birth_category=preterm SGA,12.4835071496862
+sex-female__constant__site-edu-season-birth,constant,birth_category=preterm AGA,8.5647394118482
+sex-female__constant__site-edu-season-birth,constant,birth_category=term SGA,10.423181258857
+sex-female__constant__site-edu-season-birth,constant,birth_category=term AGA,6.81754607917663
+birth-preterm-aga__constant__none,constant,mean,9.98773410803954
+birth-preterm-aga__constant__site-sex-edu-season,constant,mean,8.65768301881921
+birth-preterm-aga__constant__site-sex-edu-season,constant,site=Bangladesh,10.3444533867962
+birth-preterm-aga__constant__site-sex-edu-season,constant,site=Pakistan,9.95605263940599
+birth-preterm-aga__constant__site-sex-edu-season,constant,site=Tanzania,8.75161477620135
+birth-preterm-aga__constant__site-sex-edu-season,constant,sex=male,9.35367933573557
+birth-preterm-aga__constant__site-sex-edu-season,constant,sex=female,8.00687497666048
+birth-preterm-aga__constant__site-sex-edu-season,constant,maternal_education=none,10.1797172369036
+birth-preterm-aga__constant__site-sex-edu-season,constant,maternal_education=up to 10 years,8.4923435734109
+birth-preterm-aga__constant__site-sex-edu-season,constant,maternal_education=more than 10 years,6.72604301827194
+birth-preterm-aga__constant__site-sex-edu-season,constant,season=dry,9.20099344585367
+birth-preterm-aga__constant__site-sex-edu-season,constant,season=wet,8.26871017709109
+birth-preterm-sga__constant__none,constant,mean,14.2832996304277
+birth-preterm-sga__constant__site-sex-edu-season,constant,mean,14.3548572159911
+birth-preterm-sga__constant__site-sex-edu-season,constant,site=Bangladesh,15.4382202668013
+birth-preterm-sga__constant__site-sex-edu-season,constant,site=Pakistan,13.2941647846937
+birth-preterm-sga__constant__site-sex-edu-season,constant,site=Tanzania,15.2722806650287
+birth-preterm-sga__constant__site-sex-edu-season,constant,sex=male,14.945429916977
+birth-preterm-sga__constant__site-sex-edu-season,constant,sex=female,13.8266476670485
+birth-preterm-sga__constant__site-sex-edu-season,constant,maternal_education=none,17.2943357929961
+birth-preterm-sga__constant__site-sex-edu-season,constant,maternal_education=up to 10 years,13.4307626532634
+birth-preterm-sga__constant__site-sex-edu-season,constant,maternal_education=more than 10 years,14.2585038000411
+birth-preterm-sga__constant__site-sex-edu-season,constant,season=dry,13.802150501981
+birth-preterm-sga__constant__site-sex-edu-season,constant,season=wet,14.9612847169807
+birth-term-aga__constant__none,constant,mean,7.84095413472414
+birth-term-aga__constant__site-sex-edu-season,constant,mean,7.22950806277808
+birth-term-aga__constant__site-sex-edu-season,constant,site=Bangladesh,7.03438904367254
+birth-term-aga__constant__site-sex-edu-season,constant,site=Pakistan,7.70133802836022
+birth-term-aga__constant__site-sex-edu-season,constant,site=Tanzania,8.20295705328691
+birth-term-aga__constant__site-sex-edu-season,constant,sex=male,8.08014436371473
+birth-term-aga__constant__site-sex-edu-season,constant,sex=female,6.47731109046327
+birth-term-aga__constant__site-sex-edu-season,constant,maternal_education=none,8.33783592076656
+birth-term-aga__constant__site-sex-edu-season,constant,maternal_education=up to 10 years,7.08117625818901
+birth-term-aga__constant__site-sex-edu-season,constant,maternal_education=more than 10 years,4.63271934047993
+birth-term-aga__constant__site-sex-edu-season,constant,season=dry,7.41738483884472
+birth-term-aga__constant__site-sex-edu-season,constant,season=wet,7.10991085483873
+birth-term-sga__constant__none,constant,mean,11.0761533145982
+birth-term-sga__constant__site-sex-edu-season,constant,mean,10.419933411631
+birth-term-sga__constant__site-sex-edu-season,constant,site=Bangladesh,10.3183498111758
+birth-term-sga__constant__site-sex-edu-season,constant,site=Pakistan,11.5965901094288
+birth-term-sga__constant__site-sex-edu-season,constant,site=Tanzania,11.9110571971184
+birth-term-sga__constant__site-sex-edu-season,constant,sex=male,11.4543197349348
+birth-term-sga__constant__site-sex-edu-season,constant,sex=female,10.0316070758899
+birth-term-sga__constant__site-sex-edu-season,constant,maternal_education=none,11.9419382197554
+birth-term-sga__constant__site-sex-edu-season,constant,maternal_education=up to 10 years,10.3905320742185
+birth-term-sga__constant__site-sex-edu-season,constant,maternal_education=more than 10 years,6.58399351362211
+birth-term-sga__constant__site-sex-edu-season,constant,season=dry,10.1074499455988
+birth-term-sga__constant__site-sex-edu-season,constant,season=wet,10.1832718732609
+edu-more-than-10-years__constant__none,constant,mean,6.57076012356814
+edu-more-than-10-years__constant__site-sex-season-birth,constant,mean,6.76360143916149
+edu-more-than-10-years__constant__site-sex-season-birth,constant,site=Bangladesh,5.44165006222523
+edu-more-than-10-years__constant__site-sex-season-birth,constant,site=Pakistan,5.27404846394012
+edu-more-than-10-years__constant__site-sex-season-birth,constant,site=Tanzania,8.83785546883465
+edu-more-than-10-years__constant__site-sex-season-birth,constant,sex=male,7.80409393025189
+edu-more-than-10-years__constant__site-sex-season-birth,constant,sex=female,5.87610285516257
+edu-more-than-10-years__constant__site-sex-season-birth,constant,season=dry,6.64424579436452
+edu-more-than-10-years__constant__site-sex-season-birth,constant,season=wet,6.87949779479544
+edu-more-than-10-years__constant__site-sex-season-birth,constant,birth_category=preterm SGA,19.8183725084098
+edu-more-than-10-years__constant__site-sex-season-birth,constant,birth_category=preterm AGA,5.55269271951634
+edu-more-than-10-years__constant__site-sex-season-birth,constant,birth_category=term SGA,7.26785587906384
+edu-more-than-10-years__constant__site-sex-season-birth,constant,birth_category=term AGA,6.11707916758973
+edu-none__constant__none,constant,mean,9.94278008981399
+edu-none__constant__site-sex-season-birth,constant,mean,8.77353115505991
+edu-none__constant__site-sex-season-birth,constant,site=Bangladesh,7.5862057095122
+edu-none__constant__site-sex-season-birth,constant,site=Pakistan,8.57764091882833
+edu-none__constant__site-sex-season-birth,constant,site=Tanzania,10.3914875514219
+edu-none__constant__site-sex-season-birth,constant,sex=male,10.1465602936323
+edu-none__constant__site-sex-season-birth,constant,sex=female,8.29696167140733
+edu-none__constant__site-sex-season-birth,constant,season=dry,9.18877958315171
+edu-none__constant__site-sex-season-birth,constant,season=wet,8.66014683817338
+edu-none__constant__site-sex-season-birth,constant,birth_category=preterm SGA,16.2896399599631
+edu-none__constant__site-sex-season-birth,constant,birth_category=preterm AGA,10.0496131673961
+edu-none__constant__site-sex-season-birth,constant,birth_category=term SGA,11.2030562166251
+edu-none__constant__site-sex-season-birth,constant,birth_category=term AGA,7.67734670655965
+edu-up-to-10-years__constant__none,constant,mean,8.49798852665394
+edu-up-to-10-years__constant__site-sex-season-birth,constant,mean,8.23321578401069
+edu-up-to-10-years__constant__site-sex-season-birth,constant,site=Bangladesh,7.6602642647532
+edu-up-to-10-years__constant__site-sex-season-birth,constant,site=Pakistan,8.05875048539244
+edu-up-to-10-years__constant__site-sex-season-birth,constant,site=Tanzania,8.9142745176445
+edu-up-to-10-years__constant__site-sex-season-birth,constant,sex=male,8.97861043224337
+edu-up-to-10-years__constant__site-sex-season-birth,constant,sex=female,7.52664080818807
+edu-up-to-10-years__constant__site-sex-season-birth,constant,season=dry,8.18920421781053
+edu-up-to-10-years__constant__site-sex-season-birth,constant,season=wet,8.2338699215492
+edu-up-to-10-years__constant__site-sex-season-birth,constant,birth_category=preterm SGA,13.9970533138601
+edu-up-to-10-years__constant__site-sex-season-birth,constant,birth_category=preterm AGA,9.71809930636993
+edu-up-to-10-years__constant__site-sex-season-birth,constant,birth_category=term SGA,11.5147203213804
+edu-up-to-10-years__constant__site-sex-season-birth,constant,birth_category=term AGA,7.22019664399808
+site-bangladesh__constant__none,constant,mean,8.42595200755578
+site-bangladesh__constant__sex-edu-season-birth,constant,mean,8.09062459166608
+site-bangladesh__constant__sex-edu-season-birth,constant,sex=male,8.16187217261232
+site-bangladesh__constant__sex-edu-season-birth,constant,sex=female,8.06501892975909
+site-bangladesh__constant__sex-edu-season-birth,constant,maternal_education=none,8.78236457456001
+site-bangladesh__constant__sex-edu-season-birth,constant,maternal_education=up to 10 years,8.5076143275996
+site-bangladesh__constant__sex-edu-season-birth,constant,maternal_education=more than 10 years,5.00473005660453
+site-bangladesh__constant__sex-edu-season-birth,constant,season=dry,8.33575781907555
+site-bangladesh__constant__sex-edu-season-birth,constant,season=wet,8.00765488525923
+site-bangladesh__constant__sex-edu-season-birth,constant,birth_category=preterm SGA,16.1956658603574
+site-bangladesh__constant__sex-edu-season-birth,constant,birth_category=preterm AGA,10.6036745889667
+site-bangladesh__constant__sex-edu-season-birth,constant,birth_category=term SGA,9.95639774387305
+site-bangladesh__constant__sex-edu-season-birth,constant,birth_category=term AGA,5.94252291167487
+site-pakistan__constant__none,constant,mean,9.24463583006243
+site-pakistan__constant__sex-edu-season-birth,constant,mean,8.44862513943197
+site-pakistan__constant__sex-edu-season-birth,constant,sex=male,8.68546728887354
+site-pakistan__constant__sex-edu-season-birth,constant,sex=female,8.20618791269211
+site-pakistan__constant__sex-edu-season-birth,constant,maternal_education=none,9.44916567346881
+site-pakistan__constant__sex-edu-season-birth,constant,maternal_education=up to 10 years,7.77205263284529
+site-pakistan__constant__sex-edu-season-birth,constant,maternal_education=more than 10 years,5.90332070516159
+site-pakistan__constant__sex-edu-season-birth,constant,season=dry,8.93196474380137
+site-pakistan__constant__sex-edu-season-birth,constant,season=wet,8.42340579664992
+site-pakistan__constant__sex-edu-season-birth,constant,birth_category=preterm SGA,13.6530431530705
+site-pakistan__constant__sex-edu-season-birth,constant,birth_category=preterm AGA,10.0717136237647
+site-pakistan__constant__sex-edu-season-birth,constant,birth_category=term SGA,11.6534925858201
+site-pakistan__constant__sex-edu-season-birth,constant,birth_category=term AGA,7.71813808138993
+site-tanzania__constant__none,constant,mean,8.53541968705855
+site-tanzania__constant__sex-edu-season-birth,constant,mean,8.30643611838236
+site-tanzania__constant__sex-edu-season-birth,constant,sex=male,9.1947607144149
+site-tanzania__constant__sex-edu-season-birth,constant,sex=female,7.32423548541837
+site-tanzania__constant__sex-edu-season-birth,constant,maternal_education=none,9.77510624081184
+site-tanzania__constant__sex-edu-season-birth,constant,maternal_education=up to 10 years,8.1924720657767
+site-tanzania__constant__sex-edu-season-birth,constant,maternal_education=more than 10 years,6.41723790426706
+site-tanzania__constant__sex-edu-season-birth,constant,season=dry,8.13597554950986
+site-tanzania__constant__sex-edu-season-birth,constant,season=wet,8.50855703832844
+site-tanzania__constant__sex-edu-season-birth,constant,birth_category=preterm SGA,14.6924001713779
+site-tanzania__constant__sex-edu-season-birth,constant,birth_category=preterm AGA,8.68624081805303
+site-tanzania__constant__sex-edu-season-birth,constant,birth_category=term SGA,11.9847533428032
+site-tanzania__constant__sex-edu-season-birth,constant,birth_category=term AGA,7.9734324860797

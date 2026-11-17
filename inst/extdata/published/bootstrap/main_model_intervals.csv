@@ -1,0 +1,575 @@
+model_id,source,quantity,from,to,point_estimate,boot_mean,boot_sd,L95,U95,n_boot
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N,N,undernourished,8.26308830213803,8.162871597998508,0.362816311176888,7.515680551973902,8.875012042724919,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|birth_category=preterm AGA,N,undernourished,9.27341591031557,8.989361649535253,0.6324019122488336,7.910298914275853,10.448731455532352,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|birth_category=preterm SGA,N,undernourished,14.3100576304738,14.14316461171198,1.478892672942321,10.553010728649188,16.62855743865112,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|birth_category=term AGA,N,undernourished,7.20224102622746,7.1154446454454074,0.3565343649096785,6.4904050191608444,7.780270045123647,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|birth_category=term SGA,N,undernourished,11.4469625838735,11.37331449537661,0.6499026855186925,10.144843458741024,12.624356839598049,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|site=Bangladesh,N,undernourished,7.94926739212485,7.841167143188893,0.4457326699669289,6.847146021610041,8.733355898760792,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|site=Pakistan,N,undernourished,8.78982483755386,8.42978537017628,0.5560852508339799,7.386952469750279,9.628276977189122,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|site=Tanzania,N,undernourished,9.29510951073131,9.31130525844448,0.3708689445794536,8.554848192210208,9.96842867220405,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|sex=male,N,undernourished,8.89158868586718,8.798503815965455,0.3827193183618327,8.15144157328478,9.50178267137271,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|sex=female,N,undernourished,7.70534087495972,7.6471150734169635,0.4082851645700965,6.955350505984757,8.528838709502352,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|maternal_education=more than 10 years,N,undernourished,4.86653047504552,4.712889106554683,0.7155917245570186,3.347465295743097,6.036306723667885,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|maternal_education=none,N,undernourished,9.4014596445582,9.332040855425833,0.4955609355847257,8.43277007716954,10.287343731161346,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|maternal_education=up to 10 years,N,undernourished,8.02377962646879,7.93293125431312,0.3299622257117417,7.205640038213592,8.543722105883923,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|season=dry,N,undernourished,8.2918205301081,8.215335994645462,0.4534202297468614,7.326400866661876,8.997201471849722,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,months_undernourished_from_N|season=wet,N,undernourished,8.27317150539734,8.191761702470025,0.377194808625444,7.474731034837989,8.95963710786811,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,N,D,0.399987252978918,5.2105993775754555,33.50181391670598,0.0932610722213848,16.193972140660648,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,N,L,0.28011156427444,0.7857397617840673,2.488501469531316,0.0736944313529999,5.3663971900329965,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,N,S,0.393545300600899,0.4066492507327006,0.1687716150808146,0.2202749491692929,0.7772298110571897,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,N,U,0.206177978076119,3.037027791948724,17.14961123239432,0.0146264065018628,20.34889799325591,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,N,US,0.045830005866583,1.1759267734635055,10.948023958970122,0.0003522557475468,3.661178811468842,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,N,USW,0.0531512968716215,0.1892418041571999,0.5266111844590877,0.0001303345850184,1.4229944980366749,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,N,UW,0.0021516615748252,0.0078829166844743,0.0270355635705512,0.0003187821723075,0.0969250799983141,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,N,W,1.02791793978862,28.13912279313221,120.38398002758387,0.1415204023278058,361.26916746697145,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,S,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,S,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,S,N,1.33331998971529,8.914832949315596,39.29183588779928,0.3865961670951534,44.960770716001626,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,S,U,0.0526781507740462,0.1770880043512882,0.6823403659813149,0.0038904769069865,1.505282828049258,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,S,US,0.844699720054452,1.0065499909960614,0.6048660615608351,0.3807559698085016,1.97934958733349,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,S,USW,0.116643952401445,0.3598245870400514,1.4002930255337518,0.0001170050352612,2.558682007089827,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,S,UW,0.0002169740440634,0.0001519381033128,0.0001517507843023,1.7889539792516466e-05,0.0002521475845014,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,S,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,U,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,U,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,U,N,0.364758330096787,5.990033161143678,38.476692110923935,0.0024798420328174,33.2692563762524,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,U,S,0.486205114175199,4.8014443045424,23.99260792144885,0.0050888487567086,19.003715696636274,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,U,US,0.802728382298002,3.5003487499543113,14.000964730606585,0.0718802281467323,21.82979393491067,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,U,USW,1.55279869450442,11.41242730723584,34.05120383518633,0.1121002587626476,119.78071429190216,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,U,UW,0.192543816781234,2.6536172903192075,11.778567948822086,0.0047402394741761,18.13481706989568,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,U,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,US,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,US,L,0.0027366675698089,0.0025194720833784,0.0002244471529112,0.0019562121400878,0.0028015045676505,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,US,N,0.0057362353580106,0.0059416802750297,0.0005227696514438,0.0055099334305328,0.0076037379347052,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,US,S,0.751571455864805,0.9040723565885568,0.5959905628223582,0.2660484997027924,2.568231274459709,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,US,U,0.447511738788006,5.643413065651928,25.121468785903534,0.0013406608157899,67.29177062125355,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,US,USW,0.622852814932215,0.7999242404727799,0.6832336989613701,0.164060668809254,2.3805473783934223,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,US,UW,0.400290163602559,3.736828913924715,17.75818049160473,0.0027651803897175,20.368322125073508,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,US,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,USW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,USW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,USW,N,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,USW,S,0.484599448250309,47.98341340503772,541.6994634761261,0.0009880618473043,26.178348995112543,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,USW,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,USW,US,1.25555508016727,1.5897812809299483,1.2114255383299266,0.2057349959525222,4.500598700416281,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,USW,UW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,UW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,UW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,UW,N,0.0383869969909641,0.3515640602451713,2.0939512941745617,0.0002042053494687,2.250962057530776,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,UW,S,15.4327001237877,86.5784034016072,520.0386387176118,0.9191874495041912,185.97322748421317,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,UW,U,0.208906990616311,3.978624492665617,16.575376827320355,0.018298409214349,24.345235269706745,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,UW,US,0.0082677666267147,0.0051655161178746,0.002958583406923,0.0004908517697198,0.0100279207841518,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,UW,USW,0.0545908162083733,0.5188505856275393,2.069378643664672,0.0017844646317219,2.840460136495778,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,UW,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,W,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,W,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,W,N,2.41774870355227,8.571745564195107,27.108381534687418,0.2639446244601806,63.960911534553624,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,W,S,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,W,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,W,US,1342.4660971254,1275.6423284643683,750.8993308143541,270.6499976767771,2888.8700105661133,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,W,USW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categorypreterm AGA,W,UW,0.160864428224861,1.7464923711472202,7.989338358261128,0.0011065637059223,15.1428916853277,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,N,D,0.0679831192702486,0.759672833041088,5.5430095725009725,0.0080512881007871,1.876601690509739,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,N,L,0.407531963314486,1.2547883585115904,3.897028182352844,0.1514390787141576,10.487960032781988,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,N,S,0.341611524804319,0.3650227049136775,0.1577592435455079,0.2033663153371403,0.7435160789495703,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,N,U,0.100423234075214,1.241457744820578,5.893465589051732,0.0052897328869496,8.313061841543192,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,N,US,0.219216175944862,3.0921005040840313,11.207740073542531,0.0231364017789235,23.83736390848156,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,N,USW,0.0087783237309614,0.1203497981186353,0.4409886975249996,2.3221371314779258e-05,1.0295965623926877,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,N,UW,0.239861626412106,1.319094540843488,3.4080060418466624,0.0046310744537694,11.801117091127823,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,N,W,0.581284271156866,37.254508724401056,337.2421196255807,0.0634588174988225,116.5655594885183,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,S,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,S,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,S,N,2.03435530142115,12.355746820241922,53.45239522429926,0.647983314885247,54.59267806813444,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,S,U,1.25434266811502,4.404233477895139,10.60880237817965,0.1187243468803753,22.59440669895642,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,S,US,0.664236251038804,0.7689289746144167,0.4741687767730679,0.3674081116308987,1.4903192282937991,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,S,USW,0.0197781094038532,0.1100017723052448,0.3058445812814541,0.0001506780012689,0.8480877532890638,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,S,UW,0.0027660228437474,0.0060753283839778,0.0135583445654144,1.2963618814179006e-05,0.0367864738716985,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,S,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,U,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,U,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,U,N,0.499340127450415,5.3110059220892785,19.72368645083645,0.0295870047623918,42.35131509883144,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,U,S,1.04738896822199,26.536093926309295,208.66197940475757,0.0297292174895055,86.20928924388289,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,U,US,0.481356444067265,2.324544127201457,8.027044864091613,0.0861560354947226,17.04145915453039,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,U,USW,0.769215545022199,5.428658075185518,14.597253129173987,0.0567603437631922,53.56313763001387,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,U,UW,0.0463055828541282,0.1568497465300304,0.7841717456932576,0.0018322292338648,0.6939282620518074,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,U,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,US,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,US,L,1.1751754934481,9.421209568827113,18.824646554544653,0.2469999414739737,65.10617732426616,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,US,N,48.8515434852214,64.2263824669828,60.70544660576178,10.861426164419829,156.52425903379716,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,US,S,1.1832044183702,1.4277331733423162,0.8529958442964862,0.5089617267616551,3.799645083389647,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,US,U,1.09608023132839,8.841414492120794,24.80978028975309,0.0111021859491589,83.52595971946842,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,US,USW,0.5948743378393,0.6733040853851612,0.4566380196432114,0.1411278503630444,1.703402320353333,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,US,UW,1.81803806596718,16.871940624558203,52.228464354996696,0.0313286928627153,100.59817722229984,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,US,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,USW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,USW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,USW,N,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,USW,S,0.700835495812845,27.63524686307435,231.83146173781395,0.0031374225257019,46.717079837544375,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,USW,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,USW,US,1.01447515412547,1.197430120675433,0.7617498179711529,0.2188892100675476,3.157510817814575,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,USW,UW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,UW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,UW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,UW,N,0.0732266932367159,0.1780768217758377,0.4966784385113618,0.0001761378795998,1.1498662617814808,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,UW,S,7.47145662218117,19.225510819144834,30.265033379300345,0.2940174073263658,111.04552031688462,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,UW,U,0.0980613374413592,0.5871086172402439,2.581777004104524,0.0055078260673893,3.5940464929904223,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,UW,US,0.17249261948074,0.3095122823861368,1.0698471337059514,0.0016567045883163,1.5856503841692873,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,UW,USW,0.0002122854155343,0.0004533515258713,0.0006586625118301,8.96646677281918e-05,0.00195031818034,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,UW,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,W,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,W,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,W,N,1.8780917957984,15.236165951859864,92.19248850261378,0.1851199940264142,84.5399594075364,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,W,S,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,W,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,W,US,0.0544482543073058,0.0821734167030035,0.051988182556,0.0402362108750421,0.2394712419230601,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,W,USW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm AGA,W,UW,0.187083087621961,1.5338901065544996,6.384943896848832,0.0071948719935974,16.36174901051885,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,N,D,0.158331008219403,1.918297986675889,14.899031525138964,0.0473999536179369,4.522565740302714,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,N,L,0.383024598190803,1.2276439549509095,4.1822104294934235,0.1200077111455639,11.547768951560268,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,N,S,0.673022060906912,0.723669025580508,0.3026455333899434,0.3928016193706526,1.4835789233104737,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,N,U,0.192134233084813,4.620186521624744,29.83462920358908,0.0061180140049271,30.10885782150146,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,N,US,0.163021687866377,0.8648485422599514,2.3955732472640654,0.0009636670586934,7.640904295551383,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,N,USW,0.020313537566081,0.1392679224143956,0.5858679742145078,8.377630064633029e-05,1.1333815947133608,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,N,UW,0.964628291001618,5.501780894775247,16.984124464598118,0.0191766261398515,32.233838994371226,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,N,W,0.483997733246295,8.143520229128704,46.59927507775944,0.0635726315702537,38.037480030446254,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,S,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,S,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,S,N,2.14096272877144,12.726205488271484,55.590859721474786,0.6525684176706301,59.68173186203909,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,S,U,2.95824205955495,8.436098762894126,15.058711342931222,0.167201077195819,57.074861062839005,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,S,US,0.845638704268191,0.9746969343649698,0.5759995841240138,0.4553988559163587,1.9694059073427048,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,S,USW,0.169475125254498,1.9392547881262077,17.028436875722797,0.0014737379250709,5.956634261609667,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,S,UW,0.0006122803504932,0.0081283201749098,0.0272407116630978,3.368741980731852e-05,0.0901886603436794,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,S,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,U,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,U,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,U,N,0.663343131766936,6.86814215514257,26.907559192604182,0.040787290031734,49.95861616390833,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,U,S,0.543904872305777,4.066220346127242,10.908118916725895,0.0053509098848913,30.44785265860798,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,U,US,0.661906298708296,3.5012907728804974,12.124037149790814,0.1380476243016927,24.129467615482135,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,U,USW,0.638635888729977,4.3646220803293305,12.350535091052905,0.0320832736413288,36.92375633261537,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,U,UW,0.0406471805968564,0.0751543218841881,0.1664075642835694,0.0008269652642635,0.4743866800859198,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,U,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,US,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,US,L,0.829827946291709,6.788761831913853,13.774196445926908,0.1481200243226486,44.52181247222048,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,US,N,102.839509309359,131.69549241488704,179.94326002017937,20.503103943033494,300.9899147910583,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,US,S,1.18291642553831,1.4616149785146997,0.8406435551741738,0.570550280086937,3.5778584636839352,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,US,U,1.4783098457144,8.846012108521514,30.132281240904337,0.0329228368100078,60.05453833563851,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,US,USW,0.708290381600017,0.8369648319643418,0.5663481677839896,0.1974588117841851,1.860710786283755,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,US,UW,3.14912617052242,32.05392959501252,91.36087537745505,0.4433608307847864,189.2153845892707,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,US,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,USW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,USW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,USW,N,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,USW,S,0.150014873993284,0.6139362375276516,2.4404881573833523,0.000138485541694,4.587487100937637,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,USW,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,USW,US,1.05331168426049,1.184606861625298,0.7125286946542965,0.2155758174360525,2.764385905766986,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,USW,UW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,UW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,UW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,UW,N,0.115716373198925,0.3002172060708615,0.7060931660115424,0.0034359146294585,2.604704200266016,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,UW,S,0.0011455908579055,0.0012786086445935,0.000508837979174,0.0003112866446094,0.0023611172255211,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,UW,U,0.0756706394353338,0.4586973665552703,2.800852793348456,0.0028000330707373,1.320521923011983,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,UW,US,8.48851021139701,22.086154335350606,54.47928089990164,0.0764780434524791,191.3346331665121,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,UW,USW,0.345279084580587,2.3019246771067174,8.705097094248977,0.0452293431657151,16.486115953951717,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,UW,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,W,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,W,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,W,N,1.34343222728141,3.2798839487086076,13.99624215877027,0.158583942333748,10.899507578352129,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,W,S,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,W,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,W,US,0.0566609899230771,0.0614625066883833,0.0105567777376823,0.0483885187358218,0.0891738477676371,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,W,USW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_birth_categoryterm SGA,W,UW,0.341299850710967,6.219215803140088,24.78724883621899,0.0347387482797263,74.22931995715393,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,N,D,0.340753934335637,0.3787513305770693,0.2011706438956645,0.0258015655896874,0.8806406035023775,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,N,L,7274.27172718126,13312.562005318943,30911.58221422706,5509.01483803885,36167.205876090346,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,N,S,0.975725704622621,1.0206838671816394,0.1383002510158811,0.7752881646147033,1.315786496750696,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,N,U,1.14821461721057,1.162526746020503,0.8105827956908093,0.1374385342429678,2.872130507619639,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,N,US,21.9261160991412,143.60708671674314,905.0410796653564,0.7950313425894494,433.2771156558274,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,N,USW,0.17592362332559,2.2816211807307583,12.985489671196156,0.0009001380080383,7.732507543966644,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,N,UW,2.17780938951264,5.392882436729344,22.5488696337391,0.0863491809067612,14.706315614446842,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,N,W,1.50465288724178,1.7423979314451783,0.8206276498605098,0.739128028327704,3.830990602006627,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,S,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,S,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,S,N,1.25189530805408,1.3550504831575123,0.3166881229888668,0.8676195724399588,2.1268657953477432,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,S,U,0.0449298667366133,0.3299948951416526,1.108274675257777,0.0045788001874551,2.3990586717819924,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,S,US,1.17275214634114,1.2010560958589098,0.2595093174995395,0.7791066649531246,1.8232074367187732,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,S,USW,0.0166262086130708,0.0214690981773229,0.0090277780317837,0.0123151543974363,0.044197850094489,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,S,UW,1.57403606437926,178.70573119967045,2094.027373450883,0.0705852214235822,56.755580478392055,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,S,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,U,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,U,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,U,N,0.882231370588167,1.0026433984699246,0.9151331017320896,0.0142544282111734,3.04117509321421,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,U,S,1.46765033753281,54.660155862696826,396.4911497098404,0.0117391488539057,310.68045453484075,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,U,US,0.679783117574455,0.7484084475305187,0.3273233746095473,0.2413875315423111,1.552544159341122,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,U,USW,6.02014211765826,118.59350054505984,389.300515944643,1.4331966075656513,1127.3775301514006,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,U,UW,13.8355298775606,66.30450176045949,188.08505543700525,2.510175658500572,468.3989221061899,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,U,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,US,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,US,L,5673.30127511867,5333.876707002294,948.089933735455,3370.6288980194604,6947.27845899412,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,US,N,0.953479417833968,2.868501120884919,12.389003252202604,0.0312137103877305,15.469872271516708,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,US,S,1.17901454378539,1.2349690627197574,0.3167542742816832,0.7936266808701619,1.9497783930854673,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,US,U,5.76462817652727,179.1494495973727,661.9778882244041,0.1243406885736422,1152.2815719463017,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,US,USW,1.89196340363207,2.1270295911673753,0.6172990202128914,1.2936246224259065,3.604294143029343,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,US,UW,1.12981584844748,1.9769144221543544,9.76165309800649,0.0082321541461897,5.67257785721745,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,US,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,USW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,USW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,USW,N,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,USW,S,0.0050390288353315,0.0098875846388889,0.0501290697443488,0.0023146707907251,0.0123348108064016,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,USW,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,USW,US,1.19663424210581,1.2898394430691118,0.3177589882303165,0.8205116815317799,2.0614081328869163,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,USW,UW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,UW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,UW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,UW,N,1.38441886092429,3.920248983661113,21.56256935189109,0.010241523006396,10.565845311544468,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,UW,S,0.0002134307515256,0.0003128341376717,0.000313898730678,4.073768132514411e-05,0.0008665143493136,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,UW,U,5.48182708980555,17.408747700179575,37.03016602660874,1.8167248740972168,103.256551663808,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,UW,US,9351.89665863943,16425.973219908927,19481.362685120515,1349.1234772967257,59765.73784530569,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,UW,USW,0.0011557173866553,0.0022902201370629,0.0098763331641287,0.0004167888214663,0.0056577460942749,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,UW,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,W,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,W,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,W,N,1.2662542962398,1.3789895255135702,0.625774610569195,0.5620063328020364,2.979142569138131,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,W,S,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,W,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,W,US,0.874648593866017,17.818121373476664,73.72171627962021,0.0089908674979177,185.8625889353109,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,W,USW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sitePakistan,W,UW,1.00168285506001,2.385282212240382,9.465321413033674,0.0801405719094386,6.375793786171557,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,N,D,0.478433327432821,0.5368076770398098,0.2751175218109305,0.1781461556459423,1.1667392564012782,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,N,L,284.588132723501,268.20843165286624,100.60481426030124,76.3894469113457,475.5902095420813,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,N,S,1.98641874243955,2.031565313414958,0.2207682290725429,1.6446239567417271,2.5330127577389576,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,N,U,0.512741314470192,0.5524516289474594,0.3787606119873526,0.100933315414456,1.506116244879426,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,N,US,0.004212455091569,0.0068473883870464,0.0056463524500729,0.0019051509192556,0.0203743211913389,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,N,USW,0.001441506446508,0.0021824842312961,0.0017895115060887,0.0006925396912045,0.0059682236014664,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,N,UW,2.77267470906945,10.178790707865428,42.75954333414118,0.765662011469382,42.364157015544535,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,N,W,1.20379096777365,6.4678723113498915,53.8263812955364,0.5710228025763414,8.074750362035592,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,S,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,S,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,S,N,1.11051523504165,1.12451496732666,0.2205981370497497,0.7324353901866081,1.550942150521712,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,S,U,4.23061465259339,46.93079981672289,191.60420557618025,0.4349967146562691,457.1635250071346,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,S,US,0.256880138902556,0.2718043518651082,0.0710251533933807,0.1524240265381092,0.4172447835818198,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,S,USW,477.61507708605,440.521176921731,315.35188336928417,38.61735675185842,1326.640317688921,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,S,UW,152.022181503212,7694.3650739255245,50051.4399087488,106.1933846678087,41553.613379251285,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,S,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,U,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,U,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,U,N,3.1517250758112,3.4197608830434736,2.5172408623496634,0.318697069031134,10.235210372945543,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,U,S,0.400801739368036,1.4640099937080362,4.172299146574016,0.00104125104184,11.439647364521171,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,U,US,2.5310223893682,2.755893892041397,1.0446941759964548,1.1936431108313226,5.364374435445082,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,U,USW,0.0213881611109811,0.1671134046400043,1.2619254682105372,0.0112841529627513,0.847558570258262,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,U,UW,1.74874136515608,7.746917197578518,22.34255219602254,0.0322931291513728,85.68417757198814,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,U,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,US,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,US,L,0.142359882145396,0.1548197839616889,0.0226271740118781,0.1271680900252732,0.2042398977204946,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,US,N,0.0023526316177675,0.0029984864783165,0.0021872634154984,0.0013728111692098,0.0097970372395478,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,US,S,2.31966908665001,2.458554870230593,0.653974647864397,1.462528063385251,3.8867578318683735,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,US,U,6.24584928387714,487.40726193470823,2865.9455589344193,0.0191060462877765,3212.055966725754,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,US,USW,2.21107895085231,94.1247520080148,444.21586333828947,1.0068895305101504,1008.9124083240762,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,US,UW,1.18289960779014,1.5937872125172663,1.2881679387849057,0.0248711642344319,4.973263979868025,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,US,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,USW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,USW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,USW,N,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,USW,S,8.62304328097973,668.7362803619075,3440.5590763494506,0.3863113571478825,9629.439414105706,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,USW,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,USW,US,3.70809145117601,158.97224205923916,738.9357390203661,1.3705139821357777,1828.0170082378252,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,USW,UW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,UW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,UW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,UW,N,2.74328431784904,55.86171170236107,437.6721690920263,0.4469125361271406,201.1259266569517,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,UW,S,2.21876475854448,47.1074046849102,278.76271803289126,0.0149163720417871,267.58212589343503,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,UW,U,1.2753657965784,2.759560600381033,6.989757663610366,0.255636954578161,9.774445669189916,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,UW,US,314147.793964821,621900.5857069739,2040219.6343382837,57534.10376329916,1803201.6577757848,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,UW,USW,0.181475155185334,0.4361599314222049,1.0278271264134082,0.0008328743176001,2.995650348261573,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,UW,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,W,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,W,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,W,N,1.44175296107161,7.087457910588937,58.47669676561968,0.6317288717501784,8.810634802598651,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,W,S,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,W,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,W,US,1.53550094461162,34.415498199867876,318.03112278748824,0.0352307679401042,112.51311806661472,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,W,USW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_siteTanzania,W,UW,0.0412126984756499,0.2749323663873901,0.8135993318055368,0.0012809764391208,1.7070971904067178,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,N,D,0.870063944066759,0.9127620110042868,0.3540058715927016,0.3915185720595197,1.692242372337084,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,N,L,1.24349280091715,1.251159632706268,0.2877345713254526,0.7663110300734469,1.9000482134136103,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,N,S,0.751303800238297,0.751358628910621,0.0577694010954926,0.6350476526611826,0.8571936442413377,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,N,U,1.18229065858255,1.2634155448533757,0.5973813376038165,0.2928322878501984,2.7204120006399948,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,N,US,1.20893614245599,9.610188221130286,96.41492020828548,0.2166026635999586,7.991906033438322,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,N,USW,1024.08786226833,784.0976497325133,365.77929411189416,109.36061657657014,1602.0515123409136,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,N,UW,0.838239458295922,0.9443641038928264,0.4311335042216841,0.2499820581398967,1.9877720245624515,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,N,W,0.818053128440363,0.9662805396666544,0.4692490628363979,0.4093862897267835,2.015677322815593,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,S,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,S,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,S,N,0.937325319769506,0.9317970767423912,0.1191320500418521,0.7295028267834737,1.165755932996369,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,S,U,1.08069870771951,45.58526930906567,352.0337191173165,0.0406943413650498,19.699491044127186,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,S,US,0.75714913305877,0.7756319920496114,0.1232310495630665,0.5768823741944359,1.0129090585144298,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,S,USW,0.448681615314321,5.581174982138466,29.314150078081504,0.0036984765636852,35.34451578049773,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,S,UW,7.40203300459919,101.41753064995925,361.1467896954504,0.3512287496678533,778.1898472206582,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,S,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,U,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,U,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,U,N,1.1535206278943,1.1903525677579192,0.7194037708231011,0.1154142625407555,2.3688216293049424,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,U,S,0.975960783514996,1.6068271883603606,1.7352108649814166,0.1072482431164542,6.129276803944507,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,U,US,1.0721859969322,1.088425393874244,0.3048317558548232,0.6530486318619692,1.9403784311571817,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,U,USW,0.782064201983752,0.7682056095549711,0.3623782811135037,0.3107422127677815,1.6836428361111808,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,U,UW,1.915768485601,5.828351819612294,32.24638088212395,0.4649738274780994,18.005408066984856,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,U,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,US,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,US,L,0.791812018151776,0.9371743017941364,0.6607284255485196,0.1778075958591034,2.6155075286239886,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,US,N,1.37064006289414,2.531098469346518,4.845737883025206,0.5047250083824338,11.967879577607336,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,US,S,0.954880288385767,0.9520603433973736,0.1527179283541532,0.6766776099339077,1.266591342249881,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,US,U,0.160699117348487,0.3111252523081417,0.6532962467392543,0.0013905971511372,1.868706284721152,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,US,USW,0.84416655531801,0.8605542033883311,0.1897364659024672,0.5953944953375394,1.3258713604954226,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,US,UW,2.0250826212007,21.34650909252008,173.1381959348576,0.715740256502769,52.56758580269456,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,US,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,USW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,USW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,USW,N,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,USW,S,1.1579241552093,2.79573752398605,6.713991713518941,0.0519598535801486,21.51673046956648,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,USW,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,USW,US,1.01587317775511,1.058252753810382,0.2297083092185593,0.6554347396721745,1.5953855879192391,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,USW,UW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,UW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,UW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,UW,N,1.30737560987435,2.5028325964070977,7.602971577481345,0.3158453351509852,11.008671605288647,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,UW,S,4.19654097316839,47.56031235424858,197.0769083771546,0.1322447696454686,381.4953005459113,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,UW,U,2.05094401860083,5.583698863254884,29.12699415374172,0.716372099679896,18.62673314718805,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,UW,US,1.14539035056557e-05,1.4064922114223724e-05,9.077060727888524e-06,3.19133136189144e-06,3.81332995592856e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,UW,USW,0.407250276465819,0.6729535567761211,0.9542909493356698,0.0183637141046258,2.276863848626401,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,UW,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,W,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,W,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,W,N,1.12798065004391,1.3296558825053115,0.7317029735196292,0.5671276658942793,3.2662731666375446,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,W,S,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,W,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,W,US,0.299724419780642,11.396979776111635,94.29404580536442,0.0041185689146665,13.01552544061104,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,W,USW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_sex,W,UW,0.487479266451195,0.8220746667229566,2.8249921148321526,0.1335635674474984,2.0183429601998193,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,N,D,0.156585997605062,0.2080059827271082,0.2308901618153353,0.0005786236876316,0.8430396048643415,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,N,L,1.11431704953405,1.1768999118627106,0.6089080040191532,0.1770057658214764,2.5879852794352676,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,N,S,0.715687055852142,0.6896462640995752,0.1829894750566144,0.3444569768072196,1.0176643789784023,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,N,U,0.726023174948694,6.409175761477589,21.64777747811374,0.002442414374296,86.65529849510231,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,N,US,1.09457347536476,4.013658576735987,20.556576637388403,0.0018637502870221,22.974432612669393,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,N,USW,0.0013305400501545,0.0012641689379034,0.0001836864447638,0.0008059055494923,0.0014673833696791,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,N,UW,0.907677633634107,1.1002279421834924,1.0353914588933937,0.0031414761834941,4.1571787473477855,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,N,W,0.814288270646818,4.587634170708416,18.810197539869147,0.2141108857841346,29.17032456253315,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,S,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,S,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,S,N,2.78260697595737,3.236091037865684,1.222523882601893,1.3261802436654135,5.912439459325471,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,S,U,0.0923442924732351,0.0948016412503048,0.0051625835048034,0.0882976977144176,0.1068289645521255,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,S,US,1.16046874355822,1.180246937449732,0.5560201347515962,0.3148233863164425,2.5617113469585746,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,S,USW,0.0064028961459159,0.0059793347330992,0.0008777701295872,0.0041209997370615,0.0070485308684432,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,S,UW,0.008472413685374,0.0082358552052254,0.0007976828646914,0.005782269552778,0.0092535840214704,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,S,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,U,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,U,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,U,N,18.0217822024075,22076.49233718835,204915.69345440704,1.530190080205862,23655.54397165768,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,U,S,0.0356594539230874,0.3254454147022103,0.8970694184961989,0.0059705880041483,2.5200097494600486,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,U,US,0.0026620185081349,0.0024961655190028,0.0002080604453171,0.0019655295523803,0.002836671857576,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,U,USW,1.02238892118329,1.5530120387537285,1.2137052032924798,0.0223769829873056,4.353177489823829,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,U,UW,8.97040211986166,15388.078328337007,173147.89794878868,0.5151182228338452,15967.203407157998,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,U,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,US,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,US,L,0.0230338679500212,0.290854524236323,1.4305053471959313,0.0159164413941653,3.61679789410613,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,US,N,0.0048992659228152,0.0043968677159802,0.0007158165384382,0.0029343595035098,0.0053022544497988,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,US,S,1.11797959437835,1.2109373089931224,0.8514802591503173,0.0347737143555804,3.3858094276466386,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,US,U,3.36501686126488,46.86524372417705,155.67904470668566,0.0023388766551151,374.4654287242226,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,US,USW,1.296570360978,1.9910007576541016,7.350069820111381,0.0727275037584408,4.655241485296442,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,US,UW,0.355105642221353,0.3632869489992757,0.0147878524649263,0.346257340335004,0.4073368735314116,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,US,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,USW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,USW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,USW,N,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,USW,S,0.525914013680682,0.5417342980877254,0.0166217909170914,0.5172689703762456,0.5762009241309425,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,USW,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,USW,US,1.09034655072619,1.82008468878061,6.5041727155389495,0.2213726851598014,4.226723331016622,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,USW,UW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,UW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,UW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,UW,N,0.0013383949441258,0.002012290863973,0.0069204358686547,0.0009488507892478,0.0028061651169128,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,UW,S,5.01165186465628,557.8220995089046,2102.3442279458477,0.0114825282978233,6536.186196098518,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,UW,U,3.87306615374953,5282.630300294871,60483.18312694861,0.4794840136115341,3852.1304790135528,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,UW,US,183.133602086502,20529.1278222054,217875.7457944411,10.41402217847262,35621.77676560962,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,UW,USW,0.370899127968965,1.4105636752044417,7.118631530478191,0.0002929206051771,6.351543694307758,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,UW,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,W,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,W,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,W,N,1.22807472466464,6.9160717994915,25.98418394017834,0.4559020360752561,49.209809557254786,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,W,S,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,W,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,W,US,0.0004200882838591,0.0003861707635164,5.52077516404713e-05,0.0002609960142999,0.0004454396128159,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,W,USW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationmore than 10 years,W,UW,0.0081405079362112,0.0123281625616596,0.0456458409224204,0.0036016692176183,0.0184220951522967,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,N,D,0.340823040613559,0.3749624806085096,0.1727279934624273,0.1284591803325203,0.8053867126465245,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,N,L,0.616720254959488,0.6516079810200864,0.1882215954912943,0.3356424765241019,1.065014410174665,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,N,S,0.888957572014444,0.9182117909993048,0.1202986639077846,0.7285121394627659,1.2163821280687783,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,N,U,1.29147766807583,3.808614925609244,20.23390910596448,0.2805372058713851,9.17134720265761,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,N,US,0.778936498212789,1.8494205308654983,8.299788971453507,0.0688645003047589,4.876814978018056,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,N,USW,0.433266610653687,19.438926961723347,108.01820764872782,0.0292244007266955,110.71576481091876,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,N,UW,0.495442102264165,0.5503176713634436,0.2772415237879194,0.1493649253745171,1.2675192288826125,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,N,W,0.837262149776039,0.9747746729657254,0.8853880399003246,0.363773034031411,2.3482606311889147,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,S,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,S,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,S,N,1.21674335838031,1.329966832794661,0.2408555146355933,0.9073763442468868,1.814289782353681,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,S,U,721.791371134356,679.4002413790619,204.6496985483237,239.0064650511769,1046.9146053375675,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,S,US,0.880792278750962,0.8852269901102979,0.1845914635405545,0.6061180167690307,1.3390318506082255,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,S,USW,0.630594444592335,16.154902684375145,79.29010319712533,0.0058811977582772,136.80899797137496,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,S,UW,0.0129982089985698,0.0464530337979317,0.1482673232197792,0.0004280243691682,0.2874248716014185,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,S,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,U,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,U,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,U,N,4.76464360165334,46.11085475489546,173.77985632549385,0.8882639364897795,248.33231069692297,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,U,S,0.160943831938,0.1730233816305097,0.2644364666467161,0.0003120040054682,0.701109367592276,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,U,US,1.28835923297034,1.2865383253798237,0.567705976190892,0.4515856965067507,2.4039714279843656,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,U,USW,0.508668633839656,0.5541130289794978,0.313260569021662,0.1608457951623869,1.2096069624530568,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,U,UW,4.51299575463157,25.145943087537756,80.82916718073318,0.948417009882419,172.27999811037927,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,U,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,US,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,US,L,1.13661445805916,1.5048154467208308,1.3204792468823994,0.4117627343925284,4.422850972223836,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,US,N,0.75045781418265,1.0045390192552008,1.0557259667836068,0.0916610576938796,2.9782233811722465,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,US,S,1.29823498265494,1.3065185989435617,0.3355046993258881,0.8500180533417209,2.205781155931342,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,US,U,0.0697720439306593,0.2212734570960973,0.5355795689484427,0.0016779064516713,1.1549387121397086,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,US,USW,1.13721414167508,1.207292101211488,0.3302960835297333,0.6722003705491716,1.8979256621843383,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,US,UW,883.338668252029,757.6717703443757,218.70548414520428,273.4785543252385,1098.286458773831,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,US,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,USW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,USW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,USW,N,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,USW,S,566.206149521738,575.5375380232465,230.6731863024777,323.90913780973204,979.1727946404432,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,USW,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,USW,US,1.04350098240202,1.1354954376005624,0.2883529671373543,0.6835559690378692,1.7112233945103188,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,USW,UW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,UW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,UW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,UW,N,0.793888280055119,0.7992768105832437,0.6835990491385615,0.0111287270526171,2.4202244702317763,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,UW,S,0.0913207279796579,0.6618417459397978,4.493329975546316,0.0004278395298868,2.2994805971791457,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,UW,U,3.63482243611856,11.543381526959122,21.66953192561985,1.0904270742724087,93.1720350441934,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,UW,US,0.0060728554569598,0.0183419367343219,0.0466270010975743,0.000303088591511,0.1291638246606666,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,UW,USW,0.200739485581742,0.4672625449493717,1.5614654265137076,0.0216582632400375,2.3809286972835886,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,UW,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,W,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,W,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,W,N,1.02534249076751,1.1883028281639314,1.17012235273014,0.4601669160285876,2.857567552897189,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,W,S,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,W,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,W,US,0.0747368945214335,0.193736869862683,0.5615842134913256,0.0008871977342026,1.126010634952819,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,W,USW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_maternal_educationup to 10 years,W,UW,2.721264580512,13.105584156207442,46.79497708589781,0.4941132361951836,111.144971517567,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,N,D,0.894607324439456,0.9154159750397816,0.3568385830131697,0.3846289014716939,1.613814933462802,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,N,L,0.939036507760032,0.98136955725115,0.2338607415409956,0.6069681119394358,1.4764277479331849,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,N,S,1.03572837959405,1.0462336127870075,0.0801784282372328,0.917455959615995,1.2190839820202168,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,N,U,0.809439546570959,0.8626866549222193,0.3392360880641717,0.4413335818979167,1.558475417554301,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,N,US,0.496660744497906,0.5258768991410321,0.3803973314106283,0.0076443740973398,1.4521801371337288,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,N,USW,46.1373825520928,183.41481228773233,471.20534317791635,1.4221107667734167,842.5426471701213,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,N,UW,1.30615099757957,2.777067271930866,10.423438588205496,0.6944201326678624,4.246782702317865,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,N,W,0.859599364749958,0.900798993639216,0.3599445243737771,0.31416709116985,1.7260678769555924,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,S,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,S,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,S,N,0.820595632432245,0.831271799077983,0.1036374189581303,0.6520720217331825,1.0649771086576687,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,S,U,3.81733254892655,40.30144547793703,196.80012594579551,0.2975961973145566,255.99536326622857,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,S,US,0.595427723513118,0.6091462833535634,0.1139205276449018,0.4129987971274666,0.8178117435737439,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,S,USW,458.747954865289,468.2685252595801,265.6965170942824,107.1822168426567,1029.645220990316,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,S,UW,0.0070822247911787,0.1105383903149993,0.2813356452853379,0.0030163147329444,1.0525770019194256,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,S,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,U,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,U,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,U,N,0.852544801891155,0.9632550257844676,0.4488263654652175,0.2023221795373213,1.9669959760281792,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,U,S,519.786386126287,349.9751700980251,255.43728627963324,5.017825680012799,877.7480078259363,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,U,US,1.13072858638682,1.162578201366496,0.3103747493116172,0.6688285489666245,1.6548358543119466,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,U,USW,0.949197612196265,1.0469498005132911,0.8686617670529181,0.3607402875077106,2.559535440377417,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,U,UW,0.524036673191609,0.8175615572520133,0.7221646031858121,0.0813708381662803,2.037275815482716,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,U,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,US,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,US,L,1.15317866880627,2.181562740175495,10.102767505229334,0.3223223559458298,3.7368071669250607,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,US,N,0.602597348091618,0.6065803161735837,0.3790099539091333,0.0203111156058168,1.378145272495842,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,US,S,1.70802498882054,1.8005104198290445,0.3567102001058367,1.226804681383507,2.599935345393455,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,US,U,2.01750880099003,44.10673135992366,474.47395034964046,0.3413017853842005,42.74688432816647,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,US,USW,0.516502979039233,0.5533147801483231,0.1468770284845489,0.3222950281242428,0.898637594838537,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,US,UW,0.79620744290281,1.092996206294925,1.3125269290366923,0.2228089927352385,2.728123144421863,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,US,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,USW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,USW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,USW,N,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,USW,S,0.0015082654517411,0.0090936528957675,0.0778500668019914,0.0011394211792299,0.0088201337884291,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,USW,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,USW,US,1.5154258498578,1.5142657213165411,0.3243963227737868,0.9027708732861331,2.15809093239625,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,USW,UW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,UW,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,UW,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,UW,N,2.76777156347358,4.563982442689561,12.548031078433018,0.9973591461964452,11.606318396033744,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,UW,S,0.0018292464699816,0.0112993126860982,0.0552402901546306,0.0001890937383577,0.0333892886408605,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,UW,U,0.744596170898759,1.0231581255923925,0.6772118098922703,0.138543934581996,2.1192010761268847,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,UW,US,788.66468258901,1328.261008829438,3052.4383843867936,34.31877246493087,5675.248391937722,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,UW,USW,1.54109713883466,13.728585597735467,100.83732507526484,0.1830924810007551,45.66366903984912,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,UW,W,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,W,D,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,W,L,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,W,N,1.20227078133881,1.256453558254756,0.445129167731261,0.4736126140985199,2.044000244257159,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,W,S,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,W,U,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,W,US,1.3397624231793,11.554655026299924,80.81197756471938,0.0145332259025867,24.556332339764293,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,W,USW,1.0,1.0,0.0,1.0,1.0,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,HR_seasonwet,W,UW,0.594630041161215,0.7547418927821297,1.474611024843644,0.170667663343197,1.416926324851154,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,P24_from_N,N,D,0.0230828725000637,0.021409929315825,0.0034616783602625,0.0146265773993948,0.0279386994740568,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,P24_from_N,N,L,0.008668990576476,0.0085260829852693,0.0016235622743381,0.0056808152178822,0.0113676624966386,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,P24_from_N,N,N,0.481816897627493,0.485739002636833,0.0213641987041487,0.44439057787155,0.5254946468258322,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,P24_from_N,N,S,0.262442257327469,0.2604790163788719,0.0147341802483408,0.2327539143596561,0.2908295960647765,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,P24_from_N,N,U,0.0182829306180473,0.0190754959156969,0.0041182952670303,0.0121996257057621,0.0280083837273406,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,P24_from_N,N,US,0.144208510385858,0.1446202858138783,0.0157870903237398,0.1150030590719122,0.178132294773137,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,P24_from_N,N,USW,0.0269208149905551,0.0258875497149952,0.0044289040263544,0.0189745464868688,0.0348170087136688,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,P24_from_N,N,UW,0.020996285478066,0.0207859402714662,0.0058919896304813,0.0102735799807076,0.0320174456681724,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,P24_from_N,N,W,0.0135804404959701,0.0134766969671638,0.0015438805003794,0.0105978075248602,0.0169322894707207,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,N,D,0.0008829276323144,0.0007485965836448,0.0002451251604924,8.587994550077306e-05,0.0011827967167123,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,N,L,0.0001186266213091,0.0001013249908724,3.5238189935844366e-05,2.9609455701718013e-05,0.000166470801299,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,N,S,0.0420396554598081,0.0414850678629264,0.0016602813911163,0.0383763926070354,0.0447292061355505,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,N,U,0.0136482300434285,0.0110619764442058,0.0046737550923631,0.0029218702157224,0.0198844042693237,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,N,US,5.5803490240261e-05,5.721310664079e-05,6.88814067174304e-05,1.7153724549219877e-06,0.000252087611883,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,N,USW,3.62951531519734e-07,2.194367189301356e-07,1.831753536686874e-07,9.665367240459596e-09,7.309508847689327e-07,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,N,UW,0.0080520082624104,0.0078538743781399,0.0039127551876979,0.0016783239080999,0.0166279966991188,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,N,W,0.0163428620248444,0.0373532836590315,0.1028124638728391,0.0113389283203235,0.1828044575617558,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,S,D,0.0003483660243231,0.0003398785222121,0.0001951409250701,3.5570896402536914e-06,0.0008183251224228,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,S,L,0.0009302362391078,0.0009653304642069,0.0002713062323159,0.0004594762058775,0.0015602642209268,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,S,N,0.0683908574357957,0.0674427063531192,0.0056474505876559,0.0570220016758706,0.076986387178312,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,S,U,0.0005002027427549,0.0004280474679888,0.0004197003475007,6.24369690466205e-06,0.0015995689061699,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,S,US,0.0365627424366581,0.0365796186432505,0.0048503435378326,0.0287827740536616,0.0474025130759864,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,S,USW,2.86196249265027e-06,2.4532869162369272e-06,2.143364318868686e-06,8.044377878526409e-08,7.2054081823360424e-06,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,S,UW,1.87982934327263e-06,1.7120127183345696e-06,2.414164462807763e-06,1.1339350731441125e-07,9.463037687969486e-06,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,S,W,0.0001599941939427,0.0004600427054426,0.0006816573287895,1.712280634681663e-05,0.0022146498222778,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,U,D,1.51869345641032e-05,1.421091071056846e-05,1.0431634687706014e-06,1.2230461437935328e-05,1.634040235433562e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,U,L,2.29238090562688e-06,2.164051164807829e-06,5.165553307966896e-08,2.0466154164761626e-06,2.236270231986617e-06,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,U,N,0.235327139308434,0.1881050758559092,0.1175840958105212,0.0140057846967959,0.4409286316463733,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,U,S,0.0021981157639236,0.0017523427068588,0.0017652666733726,3.6413624535123946e-05,0.0060066404777406,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,U,US,0.272682465873196,0.2556541896377289,0.0431478342727774,0.1786113056329098,0.345266968988392,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,U,USW,0.0072024429659939,0.0079701225282315,0.0104356917960568,0.0002936382521945,0.0271892709812003,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,U,UW,0.427435700678808,1.0443056995840077,1.531196639637989,0.0816714452027272,4.716926805543951,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,U,W,6.95410375964537e-05,6.393841440932653e-05,3.3295255814016833e-06,5.587981431488663e-05,6.847413495129757e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,US,D,0.0021729702616894,0.0022856337455071,0.0007319942917758,0.0011354193345655,0.0037709228335305,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,US,L,2.53978815039621e-06,2.206320137104113e-06,5.296286344932322e-07,1.1514008431646923e-06,3.2395899141419618e-06,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,US,N,0.000226205961274,0.0001764512962818,8.373888736043194e-05,5.960269392667015e-06,0.0003197083051084,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,US,S,0.0624806113960153,0.0601161811867299,0.0062582801049196,0.0482364512837001,0.0730459873182912,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,US,U,0.0010022566402921,0.0007862786472701,0.0016250967400209,4.096766979419067e-06,0.0055565575630861,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,US,USW,0.0520384298573429,0.1341849363117549,0.2664718121491828,0.0325171031770879,0.9941849230717736,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,US,UW,0.0022120025146817,0.0013223260262679,0.0008376455472607,3.935091669346355e-05,0.0029435807790461,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,US,W,0.0003179314882036,0.0003450303722947,0.0004326638762112,5.3436909363643905e-06,0.0012560810624014,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,USW,D,0.0040747530495586,0.0040692456102798,0.0020506601204394,0.0008584600387731,0.0078040272558445,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,USW,L,0.0033313417137615,0.0033483937437196,0.0011100488473333,0.0013517770195773,0.0056110889902075,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,USW,N,1.92791599794574e-05,1.8184135330685467e-05,2.024880501114036e-06,1.400303210767119e-05,2.237029609865269e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,USW,S,9.8202207846286e-05,6.305664561449443e-05,4.147324598487263e-05,7.106811626862515e-06,0.0001661542972323,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,USW,U,0.0012865974315983,0.003460191001024,0.0054716044986026,8.45822739344525e-05,0.0218415598917941,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,USW,US,0.22862314337043,0.6779239267931704,1.3888756809638994,0.1347785344320186,4.50040630457989,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,USW,UW,0.0126477047336308,0.012244376074838,0.0062396166981241,0.0002614828053349,0.0241113479792809,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,UW,D,0.0024482836722911,0.0023569912962337,0.0014553643207989,5.542121111493573e-05,0.0052179800493624,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,UW,L,0.0018073196485842,0.0017692625999356,0.0008759349441796,0.000324640875893,0.0037271197860553,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,UW,N,0.107877839917896,0.0873712762559058,0.0542581719127883,0.0006718580511659,0.1976653443692931,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,UW,S,1.21690836099173e-05,9.941754510130567e-06,1.011258979574048e-05,4.850740361348374e-07,3.400271278492842e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,UW,U,0.483996553712063,1.0574920560939476,1.479651251620108,0.369121842455436,3.435023470122953,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,UW,US,1.25856007331772e-08,1.7805298493798505e-08,4.4901677941222244e-08,9.791057189233991e-10,9.079843708740603e-08,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,UW,USW,3.08790142123967e-05,2.5179961234226937e-05,2.3299478040437206e-05,6.81952004101424e-07,9.16424371611368e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,UW,W,0.0182039447483332,0.0219506506692145,0.0183295410415695,0.0005713376239147,0.0785507375842329,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,W,D,0.0033067681053842,0.0043874385741339,0.0051094238615515,1.4502015603287848e-05,0.0215783738729912,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,W,L,0.0013607471145425,0.0014615786396894,0.0010747035239445,2.49945657731035e-06,0.0040664784356854,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,W,N,0.601573806207084,1.5388556120021508,5.007078223125923,0.4711652271291066,8.342035591753389,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,W,S,1.49562948325375e-05,1.4177602846077167e-05,3.442039328836966e-07,1.3481593863358354e-05,1.4676276619383844e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,W,U,6.64046714765792e-05,6.151892250915379e-05,3.585418740896345e-06,5.407516850112013e-05,6.766681917739099e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,W,US,8.20870002486209e-06,5.893377282037438e-06,3.2487317189601135e-06,7.167879831685147e-07,1.2095355058542348e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,W,USW,1.13170534231913e-05,1.0619138182421166e-05,3.286994689367684e-07,9.710548536963583e-06,1.1050602646737329e-05,148
+pooled__constant__site-sex-edu-season-birth,polished_refit_two_seeds,Q_per_month,W,UW,0.0222449833771833,0.0259957730312591,0.0304942575280197,0.0024785395345657,0.088511952188572,148

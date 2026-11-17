@@ -1,0 +1,37 @@
+{
+  "model_id": "site-pakistan__constant__none",
+  "scope": "stratum",
+  "stratifier": "site",
+  "stratum": "Pakistan",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": [],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "U", "U", "S", "S", "S", "S", "S", "S", "S", "W", "W", "W", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW", "USW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "S", "US", "UW", "USW", "L", "N", "U", "US", "UW", "USW", "D", "L", "N", "U", "S", "US", "UW", "USW", "L", "N", "U", "S", "UW", "USW", "D", "L", "N", "U", "S", "W", "US", "USW", "D", "L", "N", "U", "S", "US", "UW", "D", "L"]
+  },
+  "log_baseline_intensity": [-7.5941880282868794, -6.9061633608960751, -7.1458576648778758, -8.1534017065876458, -7.4170316744928151, -11.578400036159245, -10.204642049314076, -8.5857032859485702, -5.3216161843478789, -5.5192356668018663, -6.3227246588681201, -4.026685665443261, -5.4669797587928297, -9.3243107875286313, -6.1925366530381103, -8.3728995511010549, -5.8129586134774156, -11.431451696307771, -12.457009698339013, -10.805039816627898, -8.7923679820269207, -3.8928075320997957, -7.8998826453471827, -10.300046646891984, -8.8820402984047888, -5.4601410225558196, -10.826331332296791, -8.8931835661327892, -7.9674809248325014, -7.6643901006905102, -6.4944192282062962, -9.3550277184358617, -6.0320693251241915, -9.0685594856560563, -8.6808860480566583, -5.4844933245022354, -4.4647799947120284, -8.6893729187616167, -9.6503254286972417, -6.2188614504627537, -6.9190990446896015, -9.748707368153795, -8.7673464878257299, -11.860879543042076, -9.5076626010225578, -9.9372920329668162, -5.2126028344427873, -7.9730512499509683, -10.191557417401874, -8.5098229698579555],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [],
+  "fit": {
+    "log_likelihood": -7145.4935077890505,
+    "AIC": 14390.987015578101,
+    "n_estimated_parameters": 50,
+    "n_fixed_parameters": 0,
+    "n_children": 1116,
+    "n_observations": 6079,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_SITE-Pakistan__T1-00_T2-00_H_R1",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_baseline+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -7291.3453204874604,
+    "fitter_version": "v4",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

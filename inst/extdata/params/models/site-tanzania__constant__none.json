@@ -1,0 +1,37 @@
+{
+  "model_id": "site-tanzania__constant__none",
+  "scope": "stratum",
+  "stratifier": "site",
+  "stratum": "Tanzania",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": [],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "U", "U", "S", "S", "S", "S", "S", "S", "S", "S", "W", "W", "W", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "S", "W", "US", "UW", "USW", "N", "U", "W", "US", "UW", "USW", "D", "L", "N", "U", "S", "US", "UW", "USW", "D", "N", "U", "S", "W", "UW", "USW", "D", "N", "U", "S", "W", "US", "USW", "N", "S", "US", "UW", "D"]
+  },
+  "log_baseline_intensity": [-8.0306908246249193, -6.3652399691619772, -7.5917621144564631, -13.031657083483003, -8.1841597262784358, -13.721753224544166, -10.61781850124575, -12.083839899158011, -4.9285908789848678, -5.4487429215603846, -9.2940070370467254, -4.7305644090942485, -4.5642856952896755, -9.0385975574944712, -6.061881389939126, -8.4271775161443543, -10.320281766817896, -7.0255170319638847, -10.925402349256196, -11.202717902782522, -11.78247379992086, -12.580891825707011, -3.8372692604422598, -9.0165558601952576, -9.31480342532336, -8.6350218742240941, -7.8482024250169911, -7.7026528671272425, -8.6461609883091537, -11.721435999450129, -7.7808654003970243, -5.7203956799337936, -10.411043731467942, -8.5265945430214067, -6.6468334645179681, -10.23441557464616, -4.6251518243862364, -5.6286353360866164, -8.4802813936363499, -9.9122522380381817, -5.7175771578929959, -7.0066000162923503, -8.0263354723967382, -7.7848838423324027, -4.7753192285963584, -6.7465332061588947, -7.9513888040877561],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [],
+  "fit": {
+    "log_likelihood": -7182.87606089162,
+    "AIC": 14459.7521217832,
+    "n_estimated_parameters": 47,
+    "n_fixed_parameters": 0,
+    "n_children": 1718,
+    "n_observations": 9273,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_SITE-Tanzania__T1-00_T2-00_H_R3",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_baseline+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -7263.03339518956,
+    "fitter_version": "v4",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

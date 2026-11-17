@@ -1,0 +1,4 @@
+variant,n_states,loglik,AIC,status,method_used
+primary_L_absorbing,9,-17761.0402157011,36244.0804314022,hessian_singular,BFGS_numeric_warm_loose
+A_censored,8,-16600.084401459,33872.1688029179,hessian_singular,numeric
+B_censored_ipw,8,-16676.843078724,34025.686157448,hessian_singular,numeric

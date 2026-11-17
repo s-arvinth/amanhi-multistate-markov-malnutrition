@@ -1,0 +1,37 @@
+{
+  "model_id": "birth-preterm-aga__constant__none",
+  "scope": "stratum",
+  "stratifier": "birth_category",
+  "stratum": "preterm AGA",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": [],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "U", "S", "S", "S", "S", "S", "S", "W", "W", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "S", "US", "UW", "USW", "N", "U", "US", "USW", "D", "L", "N", "S", "US", "UW", "USW", "D", "N", "U", "S", "UW", "USW", "D", "N", "U", "S", "W", "US", "USW", "D", "N", "S", "US", "UW", "D", "L"]
+  },
+  "log_baseline_intensity": [-8.0613533434223985, -6.5861580635939578, -6.7653324712071843, -9.2447383655101341, -8.1190367328572997, -11.383460535468545, -9.0829428437668582, -9.9208632365849319, -5.9719000663045652, -6.260828540541068, -5.1574200514390913, -5.3322768810971226, -6.22408589198655, -6.4924839498697544, -10.333835357202886, -6.3394546090263155, -11.938085271487884, -11.172107864873912, -9.0817061729353021, -3.515305282997347, -9.990294965578288, -5.4312265123917571, -5.3674501258109046, -9.6997369300853329, -7.7331346786127018, -12.639235845537343, -9.311597838701255, -6.6425212146645798, -10.777468713548229, -6.5331415595818552, -10.586543642107307, -6.1882100804238984, -5.7562766196195572, -9.8261977676476349, -6.2918224756943566, -6.4787088079831072, -5.5859172662102896, -8.6177090088855763, -10.665265868467033, -8.577116402143691, -5.1188501488366969, -7.1415897202909697, -8.2398207488104891, -8.3147119621034591],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [],
+  "fit": {
+    "log_likelihood": -1548.81559905686,
+    "AIC": 3185.6311981137101,
+    "n_estimated_parameters": 44,
+    "n_fixed_parameters": 0,
+    "n_children": 288,
+    "n_observations": 1553,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_BIRTH_CAT-PT-AGA__T1-00_T2-00_H_R2",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_baseline+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -1570.3185751266799,
+    "fitter_version": "v4",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

@@ -1,0 +1,11 @@
+^data-raw$
+^docs$
+^examples$
+^paper$
+^figures$
+^renv$
+^renv\.lock$
+^\.github$
+^README\.md$
+^LICENSE\.md$
+^\.Rprofile$

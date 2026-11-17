@@ -1,0 +1,3 @@
+variant,loglik,AIC,nopt,status,hessian_pd,optim_code
+primary,-17749.9095702117,36221.8191404234,361,hessian_singular,False,0
+boundary_excluded_0.2,-10530.9293077219,21503.8586154438,221,hessian_singular,False,0

@@ -1,0 +1,2 @@
+n_subjects,n_lost,n_reweighted,weight_min,weight_median,weight_max,weight_mean,p_not_lost_marginal
+3504,114,3390,0.967465754238562,0.970282381467333,1.15296665679421,0.999999794111522,0.967465753424658

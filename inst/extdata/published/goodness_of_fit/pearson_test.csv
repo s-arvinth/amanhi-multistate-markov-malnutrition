@@ -1,0 +1,28 @@
+model_id,stratifier,stratum,time_structure,stat,df_lower,p_lower,df_upper,p_upper,note
+pooled__constant__none,,,constant,2427.84266243381,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+pooled__constant__site,,,constant,2341.01125766948,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+pooled__constant__site-sex-edu-season-birth,,,constant,2178.43034506391,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+pooled__age_6_12__site-sex-edu-season-birth,,,age_6_12,276251338.198121,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+sex-male__constant__none,sex,1,constant,1467.12537038728,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+sex-male__constant__site-edu-season-birth,sex,1,constant,9106881388.75292,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+sex-female__constant__none,sex,2,constant,1512.16953033066,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+sex-female__constant__site-edu-season-birth,sex,2,constant,1428.54932512268,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+birth-preterm-aga__constant__none,birth_category,preterm AGA,constant,744.679111409044,,,472,1.46549439250521e-14,pearson.msm approximate; anti-conservative with exact death times/censoring
+birth-preterm-aga__constant__site-sex-edu-season,birth_category,preterm AGA,constant,698.265343277608,,,463,8.38706881722828e-12,pearson.msm approximate; anti-conservative with exact death times/censoring
+birth-preterm-sga__constant__none,birth_category,preterm SGA,constant,499.75349631679,,,423,0.0059205061015973,pearson.msm approximate; anti-conservative with exact death times/censoring
+birth-preterm-sga__constant__site-sex-edu-season,birth_category,preterm SGA,constant,502.518992059422,,,423,0.0046364719983123,pearson.msm approximate; anti-conservative with exact death times/censoring
+birth-term-aga__constant__none,birth_category,term AGA,constant,1538.42057503966,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+birth-term-aga__constant__site-sex-edu-season,birth_category,term AGA,constant,1395.9129192234,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+birth-term-sga__constant__none,birth_category,term SGA,constant,1221.84664330322,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+birth-term-sga__constant__site-sex-edu-season,birth_category,term SGA,constant,1197.04631417516,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+edu-more-than-10-years__constant__none,maternal_education,more than 10 years,constant,389.997139079861,,,448,0.977560596257228,pearson.msm approximate; anti-conservative with exact death times/censoring
+edu-more-than-10-years__constant__site-sex-season-birth,maternal_education,more than 10 years,constant,371.87993185651,,,456,0.998439307898173,pearson.msm approximate; anti-conservative with exact death times/censoring
+edu-none__constant__none,maternal_education,none,constant,939.067598667716,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+edu-none__constant__site-sex-season-birth,maternal_education,none,constant,936.779526480633,,,495,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+edu-up-to-10-years__constant__none,maternal_education,up to 10 years,constant,1959.14522785634,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+edu-up-to-10-years__constant__site-sex-season-birth,maternal_education,up to 10 years,constant,4121.48168941791,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+site-bangladesh__constant__none,site,Bangladesh,constant,1315.76449385687,,,459,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+site-pakistan__constant__none,site,Pakistan,constant,1139.1465106305,,,495,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+site-pakistan__constant__sex-edu-season-birth,site,Pakistan,constant,1119.24274121422,,,504,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+site-tanzania__constant__none,site,Tanzania,constant,1114.36750109655,,,486,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring
+site-tanzania__constant__sex-edu-season-birth,site,Tanzania,constant,312082462.698425,,,486,0.0,pearson.msm approximate; anti-conservative with exact death times/censoring

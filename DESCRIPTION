@@ -1,0 +1,18 @@
+Package: amanhimarkov
+Title: Multistate Markov Model of Child Undernutrition in the AMANHI-ACT Cohorts
+Version: 0.1.0
+Authors@R: person("Arvinth", "Shanmugam", role = c("aut", "cre"), email = "s-arvinth@users.noreply.github.com")
+Description: Continuous-time multistate Markov models of the seven WHO-defined
+    nutritional states (plus death and loss to follow-up) from birth to 24 months,
+    with the fitted parameters of every model of the AMANHI-ACT analysis. Computes
+    transition probabilities, state occupancy, time spent undernourished, hazard
+    ratios and first-passage times for any model and child profile, and provides the
+    uniform fitting grid used to estimate the models.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Depends: R (>= 4.2)
+Imports: expm, jsonlite, stats, utils
+Suggests: msm (>= 1.8), testthat (>= 3.0.0), digest
+Config/testthat/edition: 3
+Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.1

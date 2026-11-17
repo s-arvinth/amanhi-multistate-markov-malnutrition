@@ -1,0 +1,94 @@
+{
+  "model_id": "site-bangladesh__constant__sex-edu-season-birth",
+  "scope": "stratum",
+  "stratifier": "site",
+  "stratum": "Bangladesh",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": ["sex", "maternal_education", "season", "birth_category"],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "U", "U", "S", "S", "S", "S", "S", "S", "S", "W", "W", "W", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "S", "US", "UW", "USW", "D", "N", "U", "W", "US", "UW", "USW", "D", "N", "U", "S", "US", "UW", "USW", "D", "N", "U", "S", "W", "UW", "USW", "D", "N", "U", "S", "W", "US", "USW", "D", "N", "U", "S", "US", "UW", "D"]
+  },
+  "log_baseline_intensity": [-7.2988862640597088, -6.7583692369118369, -7.3712138651406498, -12.848799426250064, -10.753291062565502, -10.668872685410756, -10.542991348001978, -20.544299145647685, -5.1940386070463926, -10.165107642264866, -5.3243774753107891, -4.9715314250798155, -10.499279645232232, -13.128664823244229, -6.2117659558687839, -8.7708746902625343, -9.2834631908980043, -6.0944064997644185, -13.54674194334387, -14.866030506300071, -10.657552576781375, -3.73310049662402, -12.281227962339484, -14.336046582538261, -14.873734772921111, -4.9522215119759068, -13.598145960004041, -9.1226322359092755, -12.627160429822254, -8.0816072948549458, -6.4774810871040485, -13.843938902404899, -8.0745433602892263, -6.7422052307857392, -9.5951978561196558, -5.5905911491175866, -5.4652433100565663, -14.981587512996565, -7.0639128239172013, -11.907083644130326, -9.9054382527081231, -8.2317308900086719, -9.2939288252938184, -13.442277388728041, -9.9042601785428328, -5.3996218515225678, -7.9158818099397452, -8.8882091396361034],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [
+    {
+      "variable": "sex",
+      "level": "female",
+      "reference": "male",
+      "mean": 0.51781104801239031,
+      "log_hazard_ratio": [0.12615988123051328, -0.058408375566046819, 0.53328261801846555, 0.25043683270867939, -1.4731623235583968, 0, 0.15978091357532612, 0, 0.036494527317221588, 0, -0.18096424936524111, 0, 0, 0, 0.017303239741658264, 0, 0, -0.08374929499265045, 0, 0, 0, 0.25014198970801305, 0, 0, 0, 0, 0, 0, 0.47159626209366068, 0, -0.0027240048570298277, 0, 0, -0.15490411743682414, 0, 0.068818257557818424, 0.03899410141081068, 0, 0, 1.9717763212684722, -0.42280511590703684, 0, 0, 0, 0, -0.032204497402634168, 0, 0],
+      "estimated": [true, true, true, true, true, false, true, false, true, false, true, false, false, false, true, false, false, true, false, false, false, true, false, false, false, false, false, false, true, false, true, false, false, true, false, true, true, false, false, true, true, false, false, false, false, true, false, false]
+    },
+    {
+      "variable": "maternal_education",
+      "level": "up to 10 years",
+      "reference": "none",
+      "mean": 0.89416623644811566,
+      "log_hazard_ratio": [-0.24196739292025832, 0.63962176055806175, -5.6663154958659625, 2.9137405465901955, -1.9512118123986948, 0, -1.3122603906336354, 0, 4.7805440258689806, 0, -0.20979324922458742, 0, 0, 0, 0.64718608305570491, 0, 0, -0.37313399372641071, 0, 0, 0, -4.9199333368985245, 0, 0, 0, 0, 0, 0, -0.54072393650868034, 0, -0.63756823125989392, 0, 0, -0.95198148776824287, 0, -0.46322945479279981, 4.833361639428567, 0, 0, -0.19007380286033693, -1.7104740614045242, 0, 0, 0, 0, -0.56982255622887568, 0, 0],
+      "estimated": [true, true, true, true, true, false, true, false, true, false, true, false, false, false, true, false, false, true, false, false, false, true, false, false, false, false, false, false, true, false, true, false, false, true, false, true, true, false, false, true, true, false, false, false, false, true, false, false]
+    },
+    {
+      "variable": "maternal_education",
+      "level": "more than 10 years",
+      "reference": "none",
+      "mean": 0.064016520392359319,
+      "log_hazard_ratio": [-2.1857771537268182, 0.34069631089952396, -5.2663787940205626, 3.0873780458882458, -4.4286363198226457, 0, -9.8782751396525708, 0, 5.0752607370458813, 0, -8.4582025846729234, 0, 0, 0, 1.3050453373376649, 0, 0, -0.20118232021107682, 0, 0, 0, -4.9938480156548994, 0, 0, 0, 0, 0, 0, -6.7853543490843578, 0, -0.81252749672013502, 0, 0, -0.94887954262863727, 0, -0.24076263360532849, 4.8303494920821164, 0, 0, -2.143716089419037, -1.3652848875512078, 0, 0, 0, 0, -0.57176812766487894, 0, 0],
+      "estimated": [true, true, true, true, true, false, true, false, true, false, true, false, false, false, true, false, false, true, false, false, false, true, false, false, false, false, false, false, true, false, true, false, false, true, false, true, true, false, false, true, true, false, false, false, false, true, false, false]
+    },
+    {
+      "variable": "season",
+      "level": "wet",
+      "reference": "dry",
+      "mean": 0.50542075374290141,
+      "log_hazard_ratio": [-0.47964943728020293, -0.012981610796726994, -0.23299280606281061, -1.0351611273897148, 4.3256948160236304, 0, 0.2046493825304114, 0, -0.69439343445191481, 0, 0.7318338530940095, 0, 0, 0, -0.071657585218811812, 0, 0, -0.3277860788393489, 0, 0, 0, -0.32959023882565081, 0, 0, 0, 0, 0, 0, -0.91604641022949518, 0, 0.88875824061798558, 0, 0, -0.75763904124683945, 0, 1.2896827055759887, 0.4328333655128816, 0, 0, -1.6340955133132549, 0.44582552441691897, 0, 0, 0, 0, 0.077650100209521261, 0, 0],
+      "estimated": [true, true, true, true, true, false, true, false, true, false, true, false, false, false, true, false, false, true, false, false, false, true, false, false, false, false, false, false, true, false, true, false, false, true, false, true, true, false, false, true, true, false, false, false, false, true, false, false]
+    },
+    {
+      "variable": "birth_category",
+      "level": "preterm AGA",
+      "reference": "preterm SGA",
+      "mean": 0.065307176045431084,
+      "log_hazard_ratio": [-1.6942237528033883, -0.87958428183479775, 0.54587353088897395, -4.183737488612314, 0.66615309326556937, 0, -0.47593982087081005, 0, -0.88060342924459856, 0, 0.12813942780115811, 0, 0, 0, 0.19223515110119196, 0, 0, 0.067210363350539898, 0, 0, 0, 0.35515577632082607, 0, 0, 0, 0, 0, 0, -3.2529965818001396, 0, -1.3270180408996861, 0, 0, -0.54280174555783023, 0, -0.91073785067532664, 2.7546993125714825, 0, 0, -5.5733727423573418, -1.8781443976747827, 0, 0, 0, 0, 0.10946613044891973, 0, 0],
+      "estimated": [true, true, true, true, true, false, true, false, true, false, true, false, false, false, true, false, false, true, false, false, false, true, false, false, false, false, false, false, true, false, true, false, false, true, false, true, true, false, false, true, true, false, false, false, false, true, false, false]
+    },
+    {
+      "variable": "birth_category",
+      "level": "term SGA",
+      "reference": "preterm SGA",
+      "mean": 0.45869901910170369,
+      "log_hazard_ratio": [-1.8279502160180219, -0.57162884983105355, -1.2995180097762415, 4.3211580272368177, 1.8084782836444551, 0, -1.9396517991217674, 0, -0.69429899141576845, 0, -0.61592147351161919, 0, 0, 0, 1.6358198686603187, 0, 0, -0.11620403276692241, 0, 0, 0, -0.69444990764402414, 0, 0, 0, 0, 0, 0, 7.4099893821094298, 0, -0.24900382746204033, 0, 0, -0.4169898596277738, 0, -1.2461650479636543, 1.9063858797391788, 0, 0, -12.370628728733729, -1.5082446932775802, 0, 0, 0, 0, 0.10831131622306442, 0, 0],
+      "estimated": [true, true, true, true, true, false, true, false, true, false, true, false, false, false, true, false, false, true, false, false, false, true, false, false, false, false, false, false, true, false, true, false, false, true, false, true, true, false, false, true, true, false, false, false, false, true, false, false]
+    },
+    {
+      "variable": "birth_category",
+      "level": "term AGA",
+      "reference": "preterm SGA",
+      "mean": 0.43443469282395458,
+      "log_hazard_ratio": [-2.2481286616817284, -1.3236250586299925, -1.0127013944559102, -3.7675972782728033, 0.45054015510244322, 0, -3.2891221626145777, 0, -0.83016546020560944, 0, -0.56345409624054377, 0, 0, 0, 1.7096525473587176, 0, 0, -0.43661701867087804, 0, 0, 0, 0.33150151356477109, 0, 0, 0, 0, 0, 0, -0.80072273108844549, 0, 0.077326345765181562, 0, 0, 0.004495067508700175, 0, -1.230553457518148, 1.1450024748255874, 0, 0, -0.94384039635868466, -10.389976062380292, 0, 0, 0, 0, 0.60019871089501242, 0, 0],
+      "estimated": [true, true, true, true, true, false, true, false, true, false, true, false, false, false, true, false, false, true, false, false, false, true, false, false, false, false, false, false, true, false, true, false, false, true, false, true, true, false, false, true, true, false, false, false, false, true, false, false]
+    }
+  ],
+  "fit": {
+    "log_likelihood": -4313.4772595797504,
+    "AIC": 8988.9545191595098,
+    "n_estimated_parameters": 181,
+    "n_fixed_parameters": 203,
+    "n_children": 829,
+    "n_observations": 4703,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_SITE-Bangladesh__T1-1F_T2-00_H_R1",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_warm_loose+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -4603.4408432378204,
+    "fitter_version": "v5",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

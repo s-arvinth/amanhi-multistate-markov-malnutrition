@@ -1,0 +1,9 @@
+step,Bangladesh,Pakistan,Tanzania,Total
+Children in AMANHI growth file,938,1127,1719,3784
+Excluded: no visit with all three z-scores,0,11,1,12
+Included in analytic panel,938,1116,1718,3772
+  alive and in follow-up at 24 months,893,955,1683,3531
+  died before 24 months,44,34,30,108
+  lost to follow-up before 24 months,1,127,5,133
+Excluded children who died (no measured visit),0,6,1,7
+Excluded children lost (no measured visit),0,4,0,4

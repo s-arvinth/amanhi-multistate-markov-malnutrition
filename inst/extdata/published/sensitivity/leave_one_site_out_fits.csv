@@ -1,0 +1,4 @@
+model_id,site_removed,status,method_used,loglik,AIC,n_kids
+pooled__constant__site-sex-edu-season-birth,Bangladesh,hessian_singular,numeric,-13425.2450885157,27420.4901770315,2675
+pooled__constant__site-sex-edu-season-birth,Pakistan,hessian_singular,numeric,-11193.3308924763,22886.6617849526,2469
+pooled__constant__site-sex-edu-season-birth,Tanzania,hessian_singular,numeric,-10911.2860462046,22408.5720924093,1864

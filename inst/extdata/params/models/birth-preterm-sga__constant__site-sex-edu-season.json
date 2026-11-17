@@ -1,0 +1,86 @@
+{
+  "model_id": "birth-preterm-sga__constant__site-sex-edu-season",
+  "scope": "stratum",
+  "stratifier": "birth_category",
+  "stratum": "preterm SGA",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": ["site", "sex", "maternal_education", "season"],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "S", "S", "S", "S", "S", "S", "S", "W", "W", "W", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "US", "UW", "USW", "N", "U", "W", "US", "USW", "D", "L", "N", "U", "S", "US", "UW", "USW", "D", "N", "S", "W", "UW", "USW", "D", "L", "N", "S", "US", "USW", "D", "S", "US", "UW", "D"]
+  },
+  "log_baseline_intensity": [-6.8005300304036247, -5.8607233643963523, -7.4760365628829755, -7.2563047784261645, -6.1933012703081616, -9.7713537909861845, -8.7659835045786831, -8.4831144935057452, -6.4208892607179147, -8.5212152892374249, -4.224974853205083, -6.4487479242120243, -6.6925003615264984, -10.098379831432585, -7.955605325632872, -5.6112122151755583, -12.003629081223172, -8.8203033950104128, -9.2526048863820503, -4.2041643099038595, -5.7316349499253461, -10.311009562903177, -9.1814452446447223, -5.5232990900882788, -7.1251012463669401, -8.1967633673860689, -11.766240904029374, -6.3368572772866907, -9.0339721479605384, -7.9161451310496709, -6.1775466688184677, -7.9212873605034986, -9.7301488409736177, -3.9363544724561925, -9.395768802372487, -4.8449001219830858, -5.274043437794079, -7.4205196176031256, -10.750490843443032, -5.5335820393946822, -9.0636739195086857, -10.060265714336849],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [
+    {
+      "variable": "site",
+      "level": "Pakistan",
+      "reference": "Bangladesh",
+      "mean": 0.46456692913385828,
+      "log_hazard_ratio": [0, -0.84486625190571596, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.38378454439763665, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "estimated": [false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]
+    },
+    {
+      "variable": "site",
+      "level": "Tanzania",
+      "reference": "Bangladesh",
+      "mean": 0.11286089238845144,
+      "log_hazard_ratio": [0, -0.044820864301588693, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -0.15328335672791912, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "estimated": [false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]
+    },
+    {
+      "variable": "sex",
+      "level": "female",
+      "reference": "male",
+      "mean": 0.51181102362204722,
+      "log_hazard_ratio": [0, -0.3993605265756337, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -0.19451160696197195, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "estimated": [false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]
+    },
+    {
+      "variable": "maternal_education",
+      "level": "up to 10 years",
+      "reference": "none",
+      "mean": 0.70603674540682415,
+      "log_hazard_ratio": [0, -1.3135984010250903, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -0.92069569338605539, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "estimated": [false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]
+    },
+    {
+      "variable": "maternal_education",
+      "level": "more than 10 years",
+      "reference": "none",
+      "mean": 0.03937007874015748,
+      "log_hazard_ratio": [0, -1.1198032846563772, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.64273207397588872, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "estimated": [false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]
+    },
+    {
+      "variable": "season",
+      "level": "wet",
+      "reference": "dry",
+      "mean": 0.49343832020997375,
+      "log_hazard_ratio": [0, 0.42079587152377312, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0.12498158567506933, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+      "estimated": [false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, true, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false]
+    }
+  ],
+  "fit": {
+    "log_likelihood": -630.08444145573606,
+    "AIC": 1368.1688829114701,
+    "n_estimated_parameters": 54,
+    "n_fixed_parameters": 240,
+    "n_children": 91,
+    "n_observations": 472,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_BIRTH_CAT-PT-SGA__T1-1F_T2-00_H_R1",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_warm_loose+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -639.34466170949497,
+    "fitter_version": "v5",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

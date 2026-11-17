@@ -1,0 +1,37 @@
+{
+  "model_id": "edu-none__constant__none",
+  "scope": "stratum",
+  "stratifier": "maternal_education",
+  "stratum": "none",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": [],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "U", "S", "S", "S", "S", "S", "S", "S", "S", "W", "W", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "S", "US", "UW", "USW", "N", "U", "W", "US", "UW", "USW", "D", "L", "N", "U", "S", "US", "UW", "USW", "N", "U", "S", "UW", "USW", "D", "L", "N", "U", "S", "W", "US", "USW", "D", "L", "N", "S", "US", "UW", "D", "L"]
+  },
+  "log_baseline_intensity": [-8.1642508857137539, -6.5559806530673983, -7.1329311486782014, -8.3875688021537194, -7.3637649162863283, -11.451279177169354, -9.7037149827491884, -8.8762314080045979, -5.8449583922064505, -5.4073462007711823, -5.3275959754977622, -4.729215051610014, -5.2598826583204996, -6.2344855448710632, -8.5614358773449837, -12.235515737377684, -6.2288565259291149, -11.243232836364403, -12.02088532861077, -10.922511007803575, -9.5681545613591688, -3.9370212387506327, -8.1173272014319373, -9.2208241862552853, -8.8553913993630164, -5.3928680996367726, -9.107254220125192, -8.1983414320754857, -7.7306436742227564, -6.4459076123558168, -9.7394391711995745, -6.2175607780256046, -9.3088469404178156, -8.9667973837220174, -5.3481239855163665, -4.8348255339674768, -6.9973942773166131, -7.1470304430401672, -6.5114060804212777, -7.3934745128775745, -9.7771651870057603, -9.2853937758440956, -10.608781502465359, -9.2851084552031882, -5.2201030906333719, -8.8676592947497355, -8.9401818732596414, -8.248588470941753],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [],
+  "fit": {
+    "log_likelihood": -4992.9840837360298,
+    "AIC": 10081.9681674721,
+    "n_estimated_parameters": 48,
+    "n_fixed_parameters": 0,
+    "n_children": 823,
+    "n_observations": 4462,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_medu_cat-No-Education__T1-00_T2-00_H_R1",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_baseline+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -5059.2739089691104,
+    "fitter_version": "v4",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

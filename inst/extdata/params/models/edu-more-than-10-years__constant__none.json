@@ -1,0 +1,37 @@
+{
+  "model_id": "edu-more-than-10-years__constant__none",
+  "scope": "stratum",
+  "stratifier": "maternal_education",
+  "stratum": "more than 10 years",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": [],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "U", "S", "S", "S", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "S", "US", "UW", "USW", "N", "US", "D", "N", "U", "US", "UW", "N", "U", "S", "UW", "USW", "D", "N", "U", "S", "W", "US", "USW", "L", "S", "US", "UW"]
+  },
+  "log_baseline_intensity": [-8.9539094011944922, -6.8049153468428853, -8.00486740918946, -9.2904663527539064, -7.8528147678303242, -11.875423816205869, -10.386914695930782, -9.4737053835194676, -4.7038133349772551, -8.4389466061535394, -8.0130646863901482, -5.6239066012914662, -5.1277350541755791, -5.674339809905808, -6.2376122470378093, -9.7197609173030362, -4.2912302166039051, -7.9929452247549442, -7.8192445046523131, -6.5344441378902802, -8.9463023774472585, -7.6423641248393688, -6.2409353416337892, -7.9654266372764733, -6.6582414353095096, -8.7674333070668045, -5.6532483582323421, -4.9005723457771815, -9.3627066824169685, -6.8899076112829754, -8.1540162735424175, -7.0197318833362008, -8.2045556159289923, -10.15733310401567, -5.3767713605524143, -7.2425985662345118],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [],
+  "fit": {
+    "log_likelihood": -695.36788848423805,
+    "AIC": 1462.73577696848,
+    "n_estimated_parameters": 36,
+    "n_fixed_parameters": 0,
+    "n_children": 144,
+    "n_observations": 796,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_medu_cat-10--years__T1-00_T2-00_H_R3",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_baseline+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -699.76811414621204,
+    "fitter_version": "v4",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

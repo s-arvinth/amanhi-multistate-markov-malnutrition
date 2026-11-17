@@ -1,0 +1,37 @@
+{
+  "model_id": "edu-up-to-10-years__constant__none",
+  "scope": "stratum",
+  "stratifier": "maternal_education",
+  "stratum": "up to 10 years",
+  "time_structure": "constant",
+  "age_breakpoints_days": [],
+  "covariates": [],
+  "time_unit": "day",
+  "states": ["N", "U", "S", "W", "US", "UW", "USW", "D", "L"],
+  "transitions": {
+    "from": ["N", "N", "N", "N", "N", "N", "N", "N", "U", "U", "U", "U", "U", "U", "U", "U", "S", "S", "S", "S", "S", "S", "S", "S", "W", "W", "W", "W", "W", "W", "W", "W", "US", "US", "US", "US", "US", "US", "US", "US", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "UW", "USW", "USW", "USW", "USW", "USW", "USW", "USW"],
+    "to": ["U", "S", "W", "US", "UW", "USW", "D", "L", "N", "S", "W", "US", "UW", "USW", "D", "L", "N", "U", "W", "US", "UW", "USW", "D", "L", "N", "U", "S", "US", "UW", "USW", "D", "L", "N", "U", "S", "W", "UW", "USW", "D", "L", "N", "U", "S", "W", "US", "USW", "D", "L", "N", "U", "S", "US", "UW", "D", "L"]
+  },
+  "log_baseline_intensity": [-7.824014703537939, -6.5619003554256263, -7.6120581831105678, -9.5815409098719542, -8.2290142192863858, -12.9950971838116, -10.514902391933939, -10.408108282876469, -5.0152346376455341, -6.6070427273511889, -10.468727896860454, -4.9747779696828776, -4.7910256571189791, -9.6959255930034622, -11.440255372227853, -9.9460905449919039, -6.0777606290152741, -8.7616434140770583, -10.831602441689036, -6.5698218165631115, -11.763410855652493, -13.458876389236291, -11.390122376438473, -10.729385369814013, -4.0084417767083389, -7.1800089893473169, -10.666218485987685, -9.1387167111604768, -5.4855188332107643, -10.504601679703262, -8.3740203715275676, -9.6634159081675719, -8.6520043991584004, -8.0186911228087823, -6.1612676390838024, -10.583110908271028, -8.0179147839653329, -6.5122548383241972, -9.741549995714422, -10.015995071802973, -5.325202496564021, -5.1157722073203615, -10.520815964776563, -8.0071806006607442, -6.5711261266018202, -6.1448562444265811, -8.8829780187702152, -9.9706738388540881, -9.7471544060179678, -8.5417693677149185, -10.641716580877141, -5.2878886878266185, -7.4283544928549166, -8.7953058621719524, -10.279179166541757],
+  "baseline_note": "log transition intensity per day with every covariate term at its sample mean (and, for age-varying models, the age-band indicators at their sample means)",
+  "terms": [],
+  "fit": {
+    "log_likelihood": -13938.211221098099,
+    "AIC": 27986.422442196199,
+    "n_estimated_parameters": 55,
+    "n_fixed_parameters": 0,
+    "n_children": 2803,
+    "n_observations": 15285,
+    "hessian_positive_definite": false
+  },
+  "provenance": {
+    "source_cell": "S_medu_cat-Upto-10-Years__T1-00_T2-00_H_R2",
+    "restarts_fitted": 3,
+    "optimiser_path": "BFGS_analytic_baseline+numeric_polish",
+    "reoptimised": true,
+    "log_likelihood_before_reoptimisation": -14038.425038383,
+    "fitter_version": "v4",
+    "msm_version": "1.8.2",
+    "status": "hessian_singular"
+  }
+}

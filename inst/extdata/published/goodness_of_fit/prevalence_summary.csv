@@ -1,0 +1,29 @@
+model_id,stratifier,stratum,time_structure,max_abs_diff_pct_points,mean_abs_diff_pct_points,worst_state,worst_t_days
+pooled__constant__none,,,constant,12.5347732418897,1.63462341059693,N,360
+pooled__constant__site,,,constant,10.8335750514176,1.66268600938748,S,360
+pooled__constant__site-sex-edu-season-birth,,,constant,12.2740943390842,1.82748101900242,S,360
+pooled__age_6_12__site-sex-edu-season-birth,,,age_6_12,9.27995754812179,1.62675465150083,S,360
+sex-male__constant__none,sex,1,constant,11.2266618203056,1.55410036631842,N,360
+sex-male__constant__site-edu-season-birth,sex,1,constant,9.46114808713924,1.66616789332724,S,360
+sex-female__constant__none,sex,2,constant,13.9218961612932,1.74537422184642,N,360
+sex-female__constant__site-edu-season-birth,sex,2,constant,11.099461168528,1.76866567894613,S,360
+birth-preterm-aga__constant__none,birth_category,preterm AGA,constant,14.0352666047368,2.23396915294956,N,360
+birth-preterm-aga__constant__site-sex-edu-season,birth_category,preterm AGA,constant,13.905097180779,2.14576203889247,S,270
+birth-preterm-sga__constant__none,birth_category,preterm SGA,constant,22.4085908207306,4.08467156710073,N,360
+birth-preterm-sga__constant__site-sex-edu-season,birth_category,preterm SGA,constant,22.9446249580697,4.10940978477142,S,90
+birth-term-aga__constant__none,birth_category,term AGA,constant,12.9072057533558,1.64940023208011,N,360
+birth-term-aga__constant__site-sex-edu-season,birth_category,term AGA,constant,9.31187517475522,1.46510604022913,S,180
+birth-term-sga__constant__none,birth_category,term SGA,constant,16.7739193210964,2.71525699488948,N,360
+birth-term-sga__constant__site-sex-edu-season,birth_category,term SGA,constant,15.2045776652329,2.55328121486703,N,360
+edu-more-than-10-years__constant__none,maternal_education,more than 10 years,constant,7.54798525483217,1.56947724656435,S,180
+edu-more-than-10-years__constant__site-sex-season-birth,maternal_education,more than 10 years,constant,9.33834096472646,1.69971884649381,S,180
+edu-none__constant__none,maternal_education,none,constant,12.8833002725728,1.84750423784148,N,360
+edu-none__constant__site-sex-season-birth,maternal_education,none,constant,11.5089834734706,1.94612868270027,S,270
+edu-up-to-10-years__constant__none,maternal_education,up to 10 years,constant,13.0973686895408,1.61821953526712,N,360
+edu-up-to-10-years__constant__site-sex-season-birth,maternal_education,up to 10 years,constant,11.5844714725215,1.67587274085689,S,360
+site-bangladesh__constant__none,site,Bangladesh,constant,14.5852007885252,2.40197923585909,N,360
+site-bangladesh__constant__sex-edu-season-birth,site,Bangladesh,constant,11.0564102890616,2.29127401082789,N,360
+site-pakistan__constant__none,site,Pakistan,constant,11.803085332078,1.80019528234294,N,360
+site-pakistan__constant__sex-edu-season-birth,site,Pakistan,constant,8.47396036657782,1.61875303185707,S,270
+site-tanzania__constant__none,site,Tanzania,constant,14.3093285399389,1.70379422052273,N,360
+site-tanzania__constant__sex-edu-season-birth,site,Tanzania,constant,13.9613083738899,1.63955411903814,S,360

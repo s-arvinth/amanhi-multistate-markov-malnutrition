@@ -1,0 +1,11 @@
+#!/usr/bin/env Rscript
+# Command line of the amanhimarkov package. Run `exec/amm help`.
+# Uses the installed package if there is one, otherwise loads the source tree it sits in.
+if (!requireNamespace("amanhimarkov", quietly = TRUE)) {
+  a <- commandArgs(FALSE); here <- dirname(dirname(normalizePath(sub("^--file=", "", a[grep("^--file=", a)]))))
+  for (f in list.files(file.path(here, "R"), full.names = TRUE)) source(f)
+  options(amanhimarkov.params_dir = file.path(here, "inst", "extdata", "params"))
+  system.file <- function(..., package = NULL) { p <- file.path(here, "inst", ...); if (file.exists(p)) p else "" }
+  environment(list_tables) <- environment(read_table) <- environment()
+  cli_main()
+} else amanhimarkov::cli_main()
