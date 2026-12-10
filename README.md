@@ -32,10 +32,12 @@ Prevalence of stunting, wasting and underweight at a given age says how many chi
 
 ## 2. The model
 
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/img/model_dark.png">
   <img alt="The nine-state model" src="docs/img/model_light.png" width="620">
 </picture>
+</p>
 
 *The nine-state model. Boxes are the seven nutritional states and the two absorbing states. Dark arrows are the principal pathways and light arrows the other allowed transitions.*
 
